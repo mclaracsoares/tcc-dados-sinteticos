@@ -1,0 +1,119 @@
+﻿python.exe : W1020 22:58:40.621000 24288 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] 
+NOTE: Redirects are currently not supported in Windows or MacOs.
+No linha:1 caractere:593
++ ... u\Scripts\python.exe'; & $py v3\great_etapa2_retomada.py 2>&1 | Tee-O ...
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1020 22:58:40....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]
+Loading weights:  43%|████▎     | 33/76 [00:00<00:00, 190.28it/s]
+Loading weights: 100%|██████████| 76/76 [00:00<00:00, 410.59it/s]
+[transformers] The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The 
+model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated 
+tokens: {'pad_token_id': 50256}.
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: 
+`ForCausalLMLoss`.
+[Training] 5.6% (1/18) [1s]
+{'loss': '2.142', 'grad_norm': '17.19', 'learning_rate': '5e-05', 'epoch': '0.3333'}
+{'loss': '1.59', 'grad_norm': '4.64', 'learning_rate': '4.722e-05', 'epoch': '0.6667'}
+{'loss': '1.497', 'grad_norm': '2.779', 'learning_rate': '4.444e-05', 'epoch': '1'}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.28it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.27it/s]
+[Training] 22.2% (4/18) [3s] loss=1.4971 lr=4.44e-05 epoch=1.00
+{'loss': '1.386', 'grad_norm': '1.681', 'learning_rate': '4.167e-05', 'epoch': '1.333'}
+{'loss': '1.466', 'grad_norm': '2.271', 'learning_rate': '3.889e-05', 'epoch': '1.667'}
+{'loss': '1.365', 'grad_norm': '1.525', 'learning_rate': '3.611e-05', 'epoch': '2'}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.45it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.45it/s]
+[Training] 38.9% (7/18) [5s] loss=1.3648 lr=3.61e-05 epoch=2.00
+[Training] 44.4% (8/18) [16s] loss=1.3785 lr=3.33e-05 epoch=2.33
+{'loss': '1.378', 'grad_norm': '1.282', 'learning_rate': '3.333e-05', 'epoch': '2.333'}
+{'loss': '1.355', 'grad_norm': '1.152', 'learning_rate': '3.056e-05', 'epoch': '2.667'}
+{'loss': '1.346', 'grad_norm': '1.186', 'learning_rate': '2.778e-05', 'epoch': '3'}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.03it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.03it/s]
+[Training] 55.6% (10/18) [18s] loss=1.3462 lr=2.78e-05 epoch=3.00
+W1020 22:59:12.609000 9672 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: 
+Redirects are currently not supported in Windows or MacOs.
+
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]
+Loading weights:  36%|███▌      | 27/76 [00:00<00:00, 263.08it/s]
+Loading weights:  71%|███████   | 54/76 [00:00<00:00, 243.02it/s]
+Loading weights: 100%|██████████| 76/76 [00:00<00:00, 333.44it/s]
+[transformers] The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The 
+model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated 
+tokens: {'pad_token_id': 50256}.
+[transformers] There were missing keys in the checkpoint model loaded: ['lm_head.weight'].
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: 
+`ForCausalLMLoss`.
+[Training] 55.6% (10/18) [1s]
+[Training] 61.1% (11/18) [3s] loss=1.3283 lr=2.50e-05 epoch=3.33
+{'loss': '1.328', 'grad_norm': '1.111', 'learning_rate': '2.5e-05', 'epoch': '3.333'}
+{'loss': '1.335', 'grad_norm': '1.753', 'learning_rate': '2.222e-05', 'epoch': '3.667'}
+{'loss': '1.316', 'grad_norm': '1.437', 'learning_rate': '1.944e-05', 'epoch': '4'}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.66it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.66it/s]
+[Training] 72.2% (13/18) [7s] loss=1.3162 lr=1.94e-05 epoch=4.00
+[Training] 77.8% (14/18) [9s] loss=1.3229 lr=1.67e-05 epoch=4.33
+{'loss': '1.323', 'grad_norm': '0.9058', 'learning_rate': '1.667e-05', 'epoch': '4.333'}
+{'loss': '1.298', 'grad_norm': '0.9383', 'learning_rate': '1.389e-05', 'epoch': '4.667'}
+{'loss': '1.314', 'grad_norm': '1.223', 'learning_rate': '1.111e-05', 'epoch': '5'}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.30it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.29it/s]
+[Training] 88.9% (16/18) [11s] loss=1.3142 lr=1.11e-05 epoch=5.00
+[Training] 94.4% (17/18) [13s] loss=1.2941 lr=8.33e-06 epoch=5.33
+{'loss': '1.294', 'grad_norm': '1.101', 'learning_rate': '8.333e-06', 'epoch': '5.333'}
+{'loss': '1.295', 'grad_norm': '0.8269', 'learning_rate': '5.556e-06', 'epoch': '5.667'}
+{'loss': '1.312', 'grad_norm': '0.9615', 'learning_rate': '2.778e-06', 'epoch': '6'}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+[Training] 100.0% (18/18) [14s] loss=1.3124 lr=2.78e-06 epoch=6.00
+{'train_runtime': '14.41', 'train_samples_per_second': '4.373', 'train_steps_per_second': '0.625', 'train_loss': '1.313', 'epoch': '6'}
+{
+ "config": {
+  "classe": 1,
+  "epocas": 6,
+  "passos_por_epoca": 3,
+  "batch": 8
+ },
+ "segundos_ate_o_kill": 30.8,
+ "checkpoints_apos_kill": [
+  "checkpoint-6",
+  "checkpoint-9"
+ ],
+ "passo_global_no_checkpoint": 9,
+ "epoca_no_checkpoint": 3.0,
+ "reinicio": {
+  "codigo_saida": 0,
+  "tempo_total_processo_s": 28.4,
+  "retomou_de": "checkpoint-9",
+  "passos_totais": 18,
+  "tempo_s": 15.5,
+  "n_logs": 18,
+  "loss_inicio": 2.1422839164733887,
+  "loss_fim": 1.3123949766159058,
+  "loss_por_epoca": {
+   "1": 1.743,
+   "2": 1.4058,
+   "3": 1.3598,
+   "4": 1.3264,
+   "5": 1.3118,
+   "6": 1.3004
+  }
+ },
+ "passou": true
+}

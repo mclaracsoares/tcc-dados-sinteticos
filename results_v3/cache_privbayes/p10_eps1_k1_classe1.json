@@ -1,0 +1,5423 @@
+{
+    "meta": {
+        "num_tuples": 21,
+        "num_attributes": 100,
+        "num_attributes_in_BN": 100,
+        "all_attributes": [
+            "AGE",
+            "SEX",
+            "INF_ANAM",
+            "STENOK_AN",
+            "FK_STENOK",
+            "IBS_POST",
+            "GB",
+            "SIM_GIPERT",
+            "DLIT_AG",
+            "ZSN_A",
+            "nr11",
+            "nr01",
+            "nr02",
+            "nr03",
+            "nr04",
+            "nr07",
+            "nr08",
+            "np01",
+            "np04",
+            "np05",
+            "np07",
+            "np08",
+            "np09",
+            "np10",
+            "endocr_01",
+            "endocr_02",
+            "endocr_03",
+            "zab_leg_01",
+            "zab_leg_02",
+            "zab_leg_03",
+            "zab_leg_04",
+            "zab_leg_06",
+            "S_AD_KBRIG",
+            "D_AD_KBRIG",
+            "S_AD_ORIT",
+            "D_AD_ORIT",
+            "O_L_POST",
+            "K_SH_POST",
+            "MP_TP_POST",
+            "SVT_POST",
+            "GT_POST",
+            "FIB_G_POST",
+            "ant_im",
+            "lat_im",
+            "inf_im",
+            "post_im",
+            "IM_PG_P",
+            "ritm_ecg_p_01",
+            "ritm_ecg_p_02",
+            "ritm_ecg_p_04",
+            "ritm_ecg_p_06",
+            "ritm_ecg_p_07",
+            "ritm_ecg_p_08",
+            "n_r_ecg_p_01",
+            "n_r_ecg_p_02",
+            "n_r_ecg_p_05",
+            "n_r_ecg_p_06",
+            "n_r_ecg_p_08",
+            "n_r_ecg_p_09",
+            "n_r_ecg_p_10",
+            "n_p_ecg_p_01",
+            "n_p_ecg_p_03",
+            "n_p_ecg_p_04",
+            "n_p_ecg_p_05",
+            "n_p_ecg_p_06",
+            "n_p_ecg_p_08",
+            "n_p_ecg_p_09",
+            "n_p_ecg_p_10",
+            "n_p_ecg_p_11",
+            "n_p_ecg_p_12",
+            "fibr_ter_01",
+            "fibr_ter_02",
+            "fibr_ter_05",
+            "fibr_ter_06",
+            "fibr_ter_07",
+            "fibr_ter_08",
+            "K_BLOOD",
+            "GIPER_Na",
+            "Na_BLOOD",
+            "ALT_BLOOD",
+            "AST_BLOOD",
+            "L_BLOOD",
+            "ROE",
+            "TIME_B_S",
+            "R_AB_1_n",
+            "R_AB_3_n",
+            "NOT_NA_KB",
+            "NITR_S",
+            "NA_R_1_n",
+            "NA_R_2_n",
+            "NA_R_3_n",
+            "NOT_NA_1_n",
+            "NOT_NA_2_n",
+            "NOT_NA_3_n",
+            "LID_S_n",
+            "B_BLOK_S_n",
+            "ANT_CA_S_n",
+            "GEPAR_S_n",
+            "ASP_S_n",
+            "TIKL_S_n"
+        ],
+        "candidate_keys": [],
+        "non_categorical_string_attributes": [],
+        "attributes_in_BN": [
+            "AGE",
+            "SEX",
+            "INF_ANAM",
+            "STENOK_AN",
+            "FK_STENOK",
+            "IBS_POST",
+            "GB",
+            "SIM_GIPERT",
+            "DLIT_AG",
+            "ZSN_A",
+            "nr11",
+            "nr01",
+            "nr02",
+            "nr03",
+            "nr04",
+            "nr07",
+            "nr08",
+            "np01",
+            "np04",
+            "np05",
+            "np07",
+            "np08",
+            "np09",
+            "np10",
+            "endocr_01",
+            "endocr_02",
+            "endocr_03",
+            "zab_leg_01",
+            "zab_leg_02",
+            "zab_leg_03",
+            "zab_leg_04",
+            "zab_leg_06",
+            "S_AD_KBRIG",
+            "D_AD_KBRIG",
+            "S_AD_ORIT",
+            "D_AD_ORIT",
+            "O_L_POST",
+            "K_SH_POST",
+            "MP_TP_POST",
+            "SVT_POST",
+            "GT_POST",
+            "FIB_G_POST",
+            "ant_im",
+            "lat_im",
+            "inf_im",
+            "post_im",
+            "IM_PG_P",
+            "ritm_ecg_p_01",
+            "ritm_ecg_p_02",
+            "ritm_ecg_p_04",
+            "ritm_ecg_p_06",
+            "ritm_ecg_p_07",
+            "ritm_ecg_p_08",
+            "n_r_ecg_p_01",
+            "n_r_ecg_p_02",
+            "n_r_ecg_p_05",
+            "n_r_ecg_p_06",
+            "n_r_ecg_p_08",
+            "n_r_ecg_p_09",
+            "n_r_ecg_p_10",
+            "n_p_ecg_p_01",
+            "n_p_ecg_p_03",
+            "n_p_ecg_p_04",
+            "n_p_ecg_p_05",
+            "n_p_ecg_p_06",
+            "n_p_ecg_p_08",
+            "n_p_ecg_p_09",
+            "n_p_ecg_p_10",
+            "n_p_ecg_p_11",
+            "n_p_ecg_p_12",
+            "fibr_ter_01",
+            "fibr_ter_02",
+            "fibr_ter_05",
+            "fibr_ter_06",
+            "fibr_ter_07",
+            "fibr_ter_08",
+            "K_BLOOD",
+            "GIPER_Na",
+            "Na_BLOOD",
+            "ALT_BLOOD",
+            "AST_BLOOD",
+            "L_BLOOD",
+            "ROE",
+            "TIME_B_S",
+            "R_AB_1_n",
+            "R_AB_3_n",
+            "NOT_NA_KB",
+            "NITR_S",
+            "NA_R_1_n",
+            "NA_R_2_n",
+            "NA_R_3_n",
+            "NOT_NA_1_n",
+            "NOT_NA_2_n",
+            "NOT_NA_3_n",
+            "LID_S_n",
+            "B_BLOK_S_n",
+            "ANT_CA_S_n",
+            "GEPAR_S_n",
+            "ASP_S_n",
+            "TIKL_S_n"
+        ]
+    },
+    "attribute_description": {
+        "AGE": {
+            "name": "AGE",
+            "data_type": "Float",
+            "is_categorical": false,
+            "is_candidate_key": false,
+            "min": -1.5883643583655758,
+            "max": 1.970744719590985,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                -1.5883643583655758,
+                -1.4104089044677477,
+                -1.2324534505699196,
+                -1.0544979966720918,
+                -0.8765425427742637,
+                -0.6985870888764356,
+                -0.5206316349786078,
+                -0.3426761810807797,
+                -0.1647207271829516,
+                0.013234726714876466,
+                0.19119018061270454,
+                0.3691456345105324,
+                0.5471010884083602,
+                0.7250565423061883,
+                0.9030119962040164,
+                1.0809674501018445,
+                1.2589229039996725,
+                1.4368783578975006,
+                1.6148338117953287,
+                1.7927892656931568
+            ],
+            "distribution_probabilities": [
+                0.25054325772535396,
+                0.027427245841217637,
+                0.0,
+                0.0,
+                0.04064785024392851,
+                0.017694983355471254,
+                0.22468765819549286,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.027416691346763954,
+                0.3341425981097656,
+                0.0,
+                0.0,
+                0.07743971518200624
+            ]
+        },
+        "SEX": {
+            "name": "SEX",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.4464132371764786,
+                0.5535867628235214
+            ]
+        },
+        "INF_ANAM": {
+            "name": "INF_ANAM",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.3648845748495764,
+                0.6351154251504235
+            ]
+        },
+        "STENOK_AN": {
+            "name": "STENOK_AN",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 6,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0,
+                2.0,
+                3.0,
+                4.0,
+                5.0,
+                6.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                0.0,
+                0.0,
+                0.44923591268612106,
+                0.5507640873138789,
+                0.0,
+                0.0
+            ]
+        },
+        "FK_STENOK": {
+            "name": "FK_STENOK",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 3,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                2.0,
+                3.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "IBS_POST": {
+            "name": "IBS_POST",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 2,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0,
+                2.0
+            ],
+            "distribution_probabilities": [
+                0.6667199006127873,
+                0.33328009938721276,
+                0.0
+            ]
+        },
+        "GB": {
+            "name": "GB",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 3,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                2.0,
+                3.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                0.7287138138774527,
+                0.27128618612254735
+            ]
+        },
+        "SIM_GIPERT": {
+            "name": "SIM_GIPERT",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "DLIT_AG": {
+            "name": "DLIT_AG",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 7,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                3.0,
+                4.0,
+                5.0,
+                6.0,
+                7.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                0.9767279829419008,
+                0.0,
+                0.0,
+                0.0,
+                0.023272017058099215
+            ]
+        },
+        "ZSN_A": {
+            "name": "ZSN_A",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "nr11": {
+            "name": "nr11",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.5,
+                0.5
+            ]
+        },
+        "nr01": {
+            "name": "nr01",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "nr02": {
+            "name": "nr02",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "nr03": {
+            "name": "nr03",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "nr04": {
+            "name": "nr04",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "nr07": {
+            "name": "nr07",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "nr08": {
+            "name": "nr08",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "np01": {
+            "name": "np01",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "np04": {
+            "name": "np04",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "np05": {
+            "name": "np05",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "np07": {
+            "name": "np07",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "np08": {
+            "name": "np08",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "np09": {
+            "name": "np09",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "np10": {
+            "name": "np10",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "endocr_01": {
+            "name": "endocr_01",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.5,
+                0.5
+            ]
+        },
+        "endocr_02": {
+            "name": "endocr_02",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.4015418489761726,
+                0.5984581510238275
+            ]
+        },
+        "endocr_03": {
+            "name": "endocr_03",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "zab_leg_01": {
+            "name": "zab_leg_01",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.3616179979297666,
+                0.6383820020702333
+            ]
+        },
+        "zab_leg_02": {
+            "name": "zab_leg_02",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.6673812076679537,
+                0.3326187923320463
+            ]
+        },
+        "zab_leg_03": {
+            "name": "zab_leg_03",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "zab_leg_04": {
+            "name": "zab_leg_04",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "zab_leg_06": {
+            "name": "zab_leg_06",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "S_AD_KBRIG": {
+            "name": "S_AD_KBRIG",
+            "data_type": "Float",
+            "is_categorical": false,
+            "is_candidate_key": false,
+            "min": -1.478700729167572,
+            "max": 1.5594631227240892,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                -1.478700729167572,
+                -1.326792536572989,
+                -1.1748843439784058,
+                -1.022976151383823,
+                -0.8710679587892398,
+                -0.7191597661946567,
+                -0.5672515736000737,
+                -0.41534338100549073,
+                -0.26343518841090763,
+                -0.11152699581632453,
+                0.04038119677825858,
+                0.19228938937284146,
+                0.34419758196742456,
+                0.49610577456200766,
+                0.6480139671565905,
+                0.7999221597511736,
+                0.9518303523457567,
+                1.1037385449403398,
+                1.255646737534923,
+                1.407554930129506
+            ],
+            "distribution_probabilities": [
+                0.1560977792701736,
+                0.03616009105192581,
+                0.0,
+                0.05286034217124722,
+                0.0,
+                0.0637883844643189,
+                0.0,
+                0.058391365019744894,
+                0.18042998006579802,
+                0.050940719769620654,
+                0.0,
+                0.009618812244396157,
+                0.15859658897427542,
+                0.019618570646594644,
+                0.0,
+                0.01499623787970121,
+                0.0,
+                0.04736762427295581,
+                0.15113350416924762,
+                0.0
+            ]
+        },
+        "D_AD_KBRIG": {
+            "name": "D_AD_KBRIG",
+            "data_type": "Float",
+            "is_categorical": false,
+            "is_candidate_key": false,
+            "min": -1.5264615703638886,
+            "max": 1.9528449378968245,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                -1.5264615703638886,
+                -1.352496244950853,
+                -1.1785309195378173,
+                -1.0045655941247817,
+                -0.8306002687117461,
+                -0.6566349432987104,
+                -0.48266961788567486,
+                -0.3087042924726391,
+                -0.13473896705960353,
+                0.03922635835343202,
+                0.2131916837664678,
+                0.38715700917950335,
+                0.5611223345925389,
+                0.7350876600055745,
+                0.9090529854186105,
+                1.083018310831646,
+                1.2569836362446816,
+                1.4309489616577171,
+                1.6049142870707527,
+                1.7788796124837887
+            ],
+            "distribution_probabilities": [
+                0.0,
+                0.21092603623291697,
+                0.054079678602035455,
+                0.0,
+                0.0,
+                0.0209910161850597,
+                0.0,
+                0.015107291391259851,
+                0.008171802573323575,
+                0.0,
+                0.0,
+                0.1567979791149342,
+                0.0,
+                0.0,
+                0.3643922298372661,
+                0.008676589463036984,
+                0.016986990505316702,
+                0.02179928131860004,
+                0.0,
+                0.12207110477625036
+            ]
+        },
+        "S_AD_ORIT": {
+            "name": "S_AD_ORIT",
+            "data_type": "Float",
+            "is_categorical": false,
+            "is_candidate_key": false,
+            "min": -1.933990298504893,
+            "max": 1.5745424747318828,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                -1.933990298504893,
+                -1.758563659843054,
+                -1.5831370211812152,
+                -1.4077103825193766,
+                -1.2322837438575378,
+                -1.056857105195699,
+                -0.8814304665338604,
+                -0.7060038278720215,
+                -0.5305771892101827,
+                -0.3551505505483439,
+                -0.17972391188650505,
+                -0.0042972732246664425,
+                0.17112936543717217,
+                0.346556004099011,
+                0.5219826427608498,
+                0.6974092814226887,
+                0.8728359200845275,
+                1.0482625587463663,
+                1.2236891974082051,
+                1.399115836070044
+            ],
+            "distribution_probabilities": [
+                0.04275271411869516,
+                0.0,
+                0.07036080267730184,
+                0.020319289910415796,
+                0.0,
+                0.0,
+                0.34370904803837554,
+                0.0,
+                0.02173138777396905,
+                0.0,
+                0.014906214939120132,
+                0.11261975944326863,
+                0.0,
+                0.0,
+                0.0,
+                0.02228326788394957,
+                0.037536308733733245,
+                0.2079032486911694,
+                0.0849237174661615,
+                0.02095424032384001
+            ]
+        },
+        "D_AD_ORIT": {
+            "name": "D_AD_ORIT",
+            "data_type": "Float",
+            "is_categorical": false,
+            "is_candidate_key": false,
+            "min": -2.7350174427086453,
+            "max": 1.6745539129652511,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                -2.7350174427086453,
+                -2.5145388749249507,
+                -2.2940603071412555,
+                -2.073581739357561,
+                -1.8531031715738662,
+                -1.6326246037901713,
+                -1.4121460360064764,
+                -1.1916674682227817,
+                -0.9711889004390868,
+                -0.7507103326553919,
+                -0.5302317648716972,
+                -0.30975319708800253,
+                -0.0892746293043074,
+                0.13120393847938727,
+                0.35168250626308195,
+                0.5721610740467771,
+                0.7926396418304718,
+                1.0131182096141664,
+                1.2335967773978616,
+                1.4540753451815562
+            ],
+            "distribution_probabilities": [
+                0.04406982912211707,
+                0.07010486869107721,
+                0.005469342270111101,
+                0.05383354465185981,
+                0.09696719523360024,
+                0.20385668535446574,
+                0.023851855851336427,
+                0.0,
+                0.000686398515946325,
+                0.0,
+                0.08892803424799584,
+                0.0,
+                0.319820513973497,
+                0.0322777684638666,
+                0.0,
+                0.0,
+                0.0,
+                0.06013396362412672,
+                0.0,
+                0.0
+            ]
+        },
+        "O_L_POST": {
+            "name": "O_L_POST",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.10438780562460687,
+                0.8956121943753932
+            ]
+        },
+        "K_SH_POST": {
+            "name": "K_SH_POST",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "MP_TP_POST": {
+            "name": "MP_TP_POST",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.5,
+                0.5
+            ]
+        },
+        "SVT_POST": {
+            "name": "SVT_POST",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "GT_POST": {
+            "name": "GT_POST",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "FIB_G_POST": {
+            "name": "FIB_G_POST",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "ant_im": {
+            "name": "ant_im",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 4,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0,
+                3.0,
+                4.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                0.23772931160109503,
+                0.0,
+                0.7622706883989049
+            ]
+        },
+        "lat_im": {
+            "name": "lat_im",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 3,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0,
+                2.0,
+                3.0
+            ],
+            "distribution_probabilities": [
+                0.21476927703385085,
+                0.0,
+                0.1790086843567784,
+                0.6062220386093709
+            ]
+        },
+        "inf_im": {
+            "name": "inf_im",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 4,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0,
+                2.0,
+                4.0
+            ],
+            "distribution_probabilities": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        "post_im": {
+            "name": "post_im",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                1.0,
+                0.0
+            ]
+        },
+        "IM_PG_P": {
+            "name": "IM_PG_P",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "ritm_ecg_p_01": {
+            "name": "ritm_ecg_p_01",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                1.0,
+                0.0
+            ]
+        },
+        "ritm_ecg_p_02": {
+            "name": "ritm_ecg_p_02",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "ritm_ecg_p_04": {
+            "name": "ritm_ecg_p_04",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                1.0,
+                0.0
+            ]
+        },
+        "ritm_ecg_p_06": {
+            "name": "ritm_ecg_p_06",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "ritm_ecg_p_07": {
+            "name": "ritm_ecg_p_07",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.5,
+                0.5
+            ]
+        },
+        "ritm_ecg_p_08": {
+            "name": "ritm_ecg_p_08",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.7889251611274699,
+                0.21107483887253004
+            ]
+        },
+        "n_r_ecg_p_01": {
+            "name": "n_r_ecg_p_01",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                1.0,
+                0.0
+            ]
+        },
+        "n_r_ecg_p_02": {
+            "name": "n_r_ecg_p_02",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "n_r_ecg_p_05": {
+            "name": "n_r_ecg_p_05",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "n_r_ecg_p_06": {
+            "name": "n_r_ecg_p_06",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "n_r_ecg_p_08": {
+            "name": "n_r_ecg_p_08",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "n_r_ecg_p_09": {
+            "name": "n_r_ecg_p_09",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "n_r_ecg_p_10": {
+            "name": "n_r_ecg_p_10",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "n_p_ecg_p_01": {
+            "name": "n_p_ecg_p_01",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "n_p_ecg_p_03": {
+            "name": "n_p_ecg_p_03",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.31329076265519457,
+                0.6867092373448054
+            ]
+        },
+        "n_p_ecg_p_04": {
+            "name": "n_p_ecg_p_04",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "n_p_ecg_p_05": {
+            "name": "n_p_ecg_p_05",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "n_p_ecg_p_06": {
+            "name": "n_p_ecg_p_06",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.20991878525693167,
+                0.7900812147430684
+            ]
+        },
+        "n_p_ecg_p_08": {
+            "name": "n_p_ecg_p_08",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "n_p_ecg_p_09": {
+            "name": "n_p_ecg_p_09",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "n_p_ecg_p_10": {
+            "name": "n_p_ecg_p_10",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.5,
+                0.5
+            ]
+        },
+        "n_p_ecg_p_11": {
+            "name": "n_p_ecg_p_11",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "n_p_ecg_p_12": {
+            "name": "n_p_ecg_p_12",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "fibr_ter_01": {
+            "name": "fibr_ter_01",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "fibr_ter_02": {
+            "name": "fibr_ter_02",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "fibr_ter_05": {
+            "name": "fibr_ter_05",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "fibr_ter_06": {
+            "name": "fibr_ter_06",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "fibr_ter_07": {
+            "name": "fibr_ter_07",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "fibr_ter_08": {
+            "name": "fibr_ter_08",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "K_BLOOD": {
+            "name": "K_BLOOD",
+            "data_type": "Float",
+            "is_categorical": false,
+            "is_candidate_key": false,
+            "min": -2.0836784272164386,
+            "max": 3.1443385561072588,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                -2.0836784272164386,
+                -1.8222775780502536,
+                -1.5608767288840688,
+                -1.299475879717884,
+                -1.038075030551699,
+                -0.776674181385514,
+                -0.5152733322193292,
+                -0.25387248305314447,
+                0.00752836611304053,
+                0.26892921527922553,
+                0.5303300644454105,
+                0.7917309136115951,
+                1.05313176277778,
+                1.314532611943965,
+                1.5759334611101496,
+                1.8373343102763346,
+                2.0987351594425196,
+                2.360136008608704,
+                2.6215368577748897,
+                2.882937706941074
+            ],
+            "distribution_probabilities": [
+                0.0,
+                0.0,
+                0.01399326804850863,
+                0.11378024825261254,
+                0.05492340725106195,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.082107045380706,
+                0.021205936838459907,
+                0.07870346994321883,
+                0.25634354542981386,
+                0.13409501233335014,
+                0.05229423636076318,
+                0.07013563495158269,
+                0.017598473303596932,
+                0.10481972190632523,
+                0.0,
+                0.0
+            ]
+        },
+        "GIPER_Na": {
+            "name": "GIPER_Na",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "Na_BLOOD": {
+            "name": "Na_BLOOD",
+            "data_type": "Float",
+            "is_categorical": false,
+            "is_candidate_key": false,
+            "min": -2.855412224791112,
+            "max": 1.621104310345699,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                -2.855412224791112,
+                -2.6315863980342713,
+                -2.407760571277431,
+                -2.18393474452059,
+                -1.9601089177637496,
+                -1.7362830910069091,
+                -1.5124572642500684,
+                -1.288631437493228,
+                -1.0648056107363875,
+                -0.840979783979547,
+                -0.6171539572227065,
+                -0.393328130465866,
+                -0.16950230370902508,
+                0.0543235230478154,
+                0.2781493498046559,
+                0.5019751765614964,
+                0.7258010033183369,
+                0.9496268300751773,
+                1.1734526568320178,
+                1.3972784835888583
+            ],
+            "distribution_probabilities": [
+                0.024829450427764476,
+                0.06825364878152106,
+                0.0,
+                0.031019452193471245,
+                0.0,
+                0.0,
+                0.025119610043817263,
+                0.0,
+                0.0,
+                0.0,
+                0.002747029515805268,
+                0.0,
+                0.09134729489248959,
+                0.5656673994263024,
+                0.0,
+                0.19101611471882865,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        "ALT_BLOOD": {
+            "name": "ALT_BLOOD",
+            "data_type": "Float",
+            "is_categorical": false,
+            "is_candidate_key": false,
+            "min": -1.157481635106557,
+            "max": 2.891233844514621,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                -1.157481635106557,
+                -0.9550458611254982,
+                -0.7526100871444393,
+                -0.5501743131633805,
+                -0.34773853918232156,
+                -0.14530276520126262,
+                0.0571330087797961,
+                0.25956878276085504,
+                0.462004556741914,
+                0.6644403307229729,
+                0.8668761047040319,
+                1.0693118786850906,
+                1.2717476526661493,
+                1.4741834266472085,
+                1.6766192006282672,
+                1.8790549746093264,
+                2.081490748590385,
+                2.283926522571444,
+                2.486362296552503,
+                2.6887980705335615
+            ],
+            "distribution_probabilities": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.376687263115796,
+                0.0,
+                0.0,
+                0.02884732450061469,
+                0.0,
+                0.3282085466985049,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.1447363861089668,
+                0.05652009574671433,
+                0.02478695193083638,
+                0.04021343189856677
+            ]
+        },
+        "AST_BLOOD": {
+            "name": "AST_BLOOD",
+            "data_type": "Float",
+            "is_categorical": false,
+            "is_candidate_key": false,
+            "min": -1.0458254781130434,
+            "max": 1.3774192002057262,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                -1.0458254781130434,
+                -0.9246632441971049,
+                -0.8035010102811664,
+                -0.682338776365228,
+                -0.5611765424492895,
+                -0.440014308533351,
+                -0.3188520746174126,
+                -0.1976898407014741,
+                -0.0765276067855356,
+                0.04463462713040278,
+                0.1657968610463414,
+                0.2869590949622798,
+                0.40812132887821817,
+                0.5292835627941568,
+                0.6504457967100952,
+                0.7716080306260338,
+                0.8927702645419722,
+                1.0139324984579108,
+                1.135094732373849,
+                1.2562569662897876
+            ],
+            "distribution_probabilities": [
+                0.0,
+                0.0,
+                0.12300439980401967,
+                0.0,
+                0.0,
+                0.07948408543111736,
+                0.014995832530107224,
+                0.19839805070085997,
+                0.0,
+                0.0,
+                0.0,
+                0.012470807882179762,
+                0.0,
+                0.0,
+                0.16910621498393089,
+                0.23800042201213376,
+                0.0,
+                0.0,
+                0.1645401866556513,
+                0.0
+            ]
+        },
+        "L_BLOOD": {
+            "name": "L_BLOOD",
+            "data_type": "Float",
+            "is_categorical": false,
+            "is_candidate_key": false,
+            "min": -1.1498587715667352,
+            "max": 3.5590948897336228,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                -1.1498587715667352,
+                -0.9144110885017174,
+                -0.6789634054366994,
+                -0.44351572237168146,
+                -0.20806803930666362,
+                0.027379643758354222,
+                0.2628273268233723,
+                0.49827500988839013,
+                0.733722692953408,
+                0.969170376018426,
+                1.2046180590834437,
+                1.4400657421484617,
+                1.6755134252134798,
+                1.9109611082784974,
+                2.1464087913435153,
+                2.381856474408533,
+                2.6173041574735514,
+                2.852751840538569,
+                3.0881995236035875,
+                3.323647206668605
+            ],
+            "distribution_probabilities": [
+                0.15894388920581787,
+                0.11561433215611494,
+                0.00517419062409394,
+                0.0,
+                0.0,
+                0.0,
+                0.04980477682661713,
+                0.0924136900374762,
+                0.09597877508533237,
+                0.11973508929589884,
+                0.0,
+                0.0,
+                0.07495845925792735,
+                0.00030858423310403297,
+                0.0,
+                0.0,
+                0.07350562415086605,
+                0.03560352935861413,
+                0.0,
+                0.17795905976813703
+            ]
+        },
+        "ROE": {
+            "name": "ROE",
+            "data_type": "Float",
+            "is_categorical": false,
+            "is_candidate_key": false,
+            "min": -0.9883717847092096,
+            "max": 4.081843955238411,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                -0.9883717847092096,
+                -0.7348609977118286,
+                -0.4813502107144475,
+                -0.22783942371706645,
+                0.025671363280314607,
+                0.27918215027769555,
+                0.5326929372750767,
+                0.7862037242724579,
+                1.039714511269839,
+                1.2932252982672199,
+                1.5467360852646008,
+                1.8002468722619822,
+                2.053757659259363,
+                2.307268446256744,
+                2.5607792332541255,
+                2.8142900202515064,
+                3.0678008072488874,
+                3.3213115942462688,
+                3.5748223812436493,
+                3.8283331682410306
+            ],
+            "distribution_probabilities": [
+                0.0,
+                0.0,
+                0.0,
+                0.14706691523510426,
+                0.11866000155754826,
+                0.05787026453934705,
+                0.015308873953840826,
+                0.03226167530592591,
+                0.02525108532177458,
+                0.015826102474419994,
+                0.0,
+                0.04536426943815725,
+                0.023068195898813152,
+                0.4052200909381232,
+                0.0,
+                0.0,
+                0.03650437556526125,
+                0.0,
+                0.07759814977168425,
+                0.0
+            ]
+        },
+        "TIME_B_S": {
+            "name": "TIME_B_S",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 1,
+            "max": 8,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                1.0,
+                2.0,
+                3.0,
+                4.0,
+                5.0,
+                6.0,
+                7.0,
+                8.0
+            ],
+            "distribution_probabilities": [
+                0.09257094726683471,
+                0.07868464284951578,
+                0.587976986667226,
+                0.11107090258771388,
+                0.07682523114940246,
+                0.052871289479307214,
+                0.0,
+                0.0
+            ]
+        },
+        "R_AB_1_n": {
+            "name": "R_AB_1_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.796507795006004,
+                0.2034922049939961
+            ]
+        },
+        "R_AB_3_n": {
+            "name": "R_AB_3_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 2,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0,
+                2.0
+            ],
+            "distribution_probabilities": [
+                1.0,
+                0.0,
+                0.0
+            ]
+        },
+        "NOT_NA_KB": {
+            "name": "NOT_NA_KB",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "NITR_S": {
+            "name": "NITR_S",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                1.0,
+                0.0
+            ]
+        },
+        "NA_R_1_n": {
+            "name": "NA_R_1_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 2,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0,
+                2.0
+            ],
+            "distribution_probabilities": [
+                0.5757040869775083,
+                0.42429591302249153,
+                0.0
+            ]
+        },
+        "NA_R_2_n": {
+            "name": "NA_R_2_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 2,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0,
+                2.0
+            ],
+            "distribution_probabilities": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+            ]
+        },
+        "NA_R_3_n": {
+            "name": "NA_R_3_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 2,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                2.0
+            ],
+            "distribution_probabilities": [
+                0.5,
+                0.5
+            ]
+        },
+        "NOT_NA_1_n": {
+            "name": "NOT_NA_1_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                1.0,
+                0.0
+            ]
+        },
+        "NOT_NA_2_n": {
+            "name": "NOT_NA_2_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        },
+        "NOT_NA_3_n": {
+            "name": "NOT_NA_3_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "LID_S_n": {
+            "name": "LID_S_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "B_BLOK_S_n": {
+            "name": "B_BLOK_S_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.0,
+                1.0
+            ]
+        },
+        "ANT_CA_S_n": {
+            "name": "ANT_CA_S_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                1.0,
+                0.0
+            ]
+        },
+        "GEPAR_S_n": {
+            "name": "GEPAR_S_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.5,
+                0.5
+            ]
+        },
+        "ASP_S_n": {
+            "name": "ASP_S_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 1,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0,
+                1.0
+            ],
+            "distribution_probabilities": [
+                0.5,
+                0.5
+            ]
+        },
+        "TIKL_S_n": {
+            "name": "TIKL_S_n",
+            "data_type": "Integer",
+            "is_categorical": true,
+            "is_candidate_key": false,
+            "min": 0,
+            "max": 0,
+            "missing_rate": 0.0,
+            "distribution_bins": [
+                0.0
+            ],
+            "distribution_probabilities": [
+                1.0
+            ]
+        }
+    },
+    "bayesian_network": [
+        [
+            "R_AB_1_n",
+            [
+                "Na_BLOOD"
+            ]
+        ],
+        [
+            "n_r_ecg_p_02",
+            [
+                "R_AB_1_n"
+            ]
+        ],
+        [
+            "inf_im",
+            [
+                "Na_BLOOD"
+            ]
+        ],
+        [
+            "D_AD_KBRIG",
+            [
+                "inf_im"
+            ]
+        ],
+        [
+            "n_r_ecg_p_09",
+            [
+                "inf_im"
+            ]
+        ],
+        [
+            "ritm_ecg_p_08",
+            [
+                "n_r_ecg_p_02"
+            ]
+        ],
+        [
+            "ROE",
+            [
+                "ritm_ecg_p_08"
+            ]
+        ],
+        [
+            "endocr_01",
+            [
+                "n_r_ecg_p_02"
+            ]
+        ],
+        [
+            "IM_PG_P",
+            [
+                "D_AD_KBRIG"
+            ]
+        ],
+        [
+            "S_AD_KBRIG",
+            [
+                "inf_im"
+            ]
+        ],
+        [
+            "nr01",
+            [
+                "S_AD_KBRIG"
+            ]
+        ],
+        [
+            "np10",
+            [
+                "S_AD_KBRIG"
+            ]
+        ],
+        [
+            "FK_STENOK",
+            [
+                "R_AB_1_n"
+            ]
+        ],
+        [
+            "SVT_POST",
+            [
+                "np10"
+            ]
+        ],
+        [
+            "K_SH_POST",
+            [
+                "endocr_01"
+            ]
+        ],
+        [
+            "n_r_ecg_p_10",
+            [
+                "np10"
+            ]
+        ],
+        [
+            "NOT_NA_1_n",
+            [
+                "endocr_01"
+            ]
+        ],
+        [
+            "nr07",
+            [
+                "np10"
+            ]
+        ],
+        [
+            "FIB_G_POST",
+            [
+                "nr07"
+            ]
+        ],
+        [
+            "n_p_ecg_p_11",
+            [
+                "inf_im"
+            ]
+        ],
+        [
+            "n_p_ecg_p_01",
+            [
+                "NOT_NA_1_n"
+            ]
+        ],
+        [
+            "n_p_ecg_p_03",
+            [
+                "D_AD_KBRIG"
+            ]
+        ],
+        [
+            "n_r_ecg_p_01",
+            [
+                "endocr_01"
+            ]
+        ],
+        [
+            "n_p_ecg_p_08",
+            [
+                "D_AD_KBRIG"
+            ]
+        ],
+        [
+            "nr11",
+            [
+                "K_SH_POST"
+            ]
+        ],
+        [
+            "np04",
+            [
+                "Na_BLOOD"
+            ]
+        ],
+        [
+            "post_im",
+            [
+                "n_r_ecg_p_09"
+            ]
+        ],
+        [
+            "NA_R_2_n",
+            [
+                "R_AB_1_n"
+            ]
+        ],
+        [
+            "NOT_NA_2_n",
+            [
+                "FIB_G_POST"
+            ]
+        ],
+        [
+            "np08",
+            [
+                "Na_BLOOD"
+            ]
+        ],
+        [
+            "ritm_ecg_p_02",
+            [
+                "n_r_ecg_p_09"
+            ]
+        ],
+        [
+            "ritm_ecg_p_01",
+            [
+                "ritm_ecg_p_02"
+            ]
+        ],
+        [
+            "GT_POST",
+            [
+                "NOT_NA_1_n"
+            ]
+        ],
+        [
+            "ASP_S_n",
+            [
+                "Na_BLOOD"
+            ]
+        ],
+        [
+            "TIME_B_S",
+            [
+                "n_r_ecg_p_01"
+            ]
+        ],
+        [
+            "fibr_ter_06",
+            [
+                "D_AD_KBRIG"
+            ]
+        ],
+        [
+            "zab_leg_01",
+            [
+                "ritm_ecg_p_08"
+            ]
+        ],
+        [
+            "nr02",
+            [
+                "IM_PG_P"
+            ]
+        ],
+        [
+            "B_BLOK_S_n",
+            [
+                "n_r_ecg_p_10"
+            ]
+        ],
+        [
+            "GIPER_Na",
+            [
+                "nr11"
+            ]
+        ],
+        [
+            "np07",
+            [
+                "n_p_ecg_p_11"
+            ]
+        ],
+        [
+            "fibr_ter_05",
+            [
+                "S_AD_KBRIG"
+            ]
+        ],
+        [
+            "endocr_02",
+            [
+                "nr01"
+            ]
+        ],
+        [
+            "NITR_S",
+            [
+                "n_r_ecg_p_01"
+            ]
+        ],
+        [
+            "np01",
+            [
+                "fibr_ter_06"
+            ]
+        ],
+        [
+            "nr08",
+            [
+                "fibr_ter_05"
+            ]
+        ],
+        [
+            "SEX",
+            [
+                "n_r_ecg_p_01"
+            ]
+        ],
+        [
+            "ritm_ecg_p_07",
+            [
+                "zab_leg_01"
+            ]
+        ],
+        [
+            "fibr_ter_08",
+            [
+                "R_AB_1_n"
+            ]
+        ],
+        [
+            "S_AD_ORIT",
+            [
+                "n_p_ecg_p_03"
+            ]
+        ],
+        [
+            "endocr_03",
+            [
+                "n_p_ecg_p_01"
+            ]
+        ],
+        [
+            "R_AB_3_n",
+            [
+                "n_r_ecg_p_10"
+            ]
+        ],
+        [
+            "L_BLOOD",
+            [
+                "np01"
+            ]
+        ],
+        [
+            "STENOK_AN",
+            [
+                "n_r_ecg_p_10"
+            ]
+        ],
+        [
+            "NA_R_1_n",
+            [
+                "n_r_ecg_p_01"
+            ]
+        ],
+        [
+            "n_p_ecg_p_12",
+            [
+                "B_BLOK_S_n"
+            ]
+        ],
+        [
+            "IBS_POST",
+            [
+                "GT_POST"
+            ]
+        ],
+        [
+            "MP_TP_POST",
+            [
+                "ritm_ecg_p_01"
+            ]
+        ],
+        [
+            "n_r_ecg_p_06",
+            [
+                "L_BLOOD"
+            ]
+        ],
+        [
+            "nr03",
+            [
+                "n_p_ecg_p_08"
+            ]
+        ],
+        [
+            "ANT_CA_S_n",
+            [
+                "fibr_ter_05"
+            ]
+        ],
+        [
+            "INF_ANAM",
+            [
+                "S_AD_KBRIG"
+            ]
+        ],
+        [
+            "fibr_ter_07",
+            [
+                "D_AD_KBRIG"
+            ]
+        ],
+        [
+            "ZSN_A",
+            [
+                "fibr_ter_05"
+            ]
+        ],
+        [
+            "O_L_POST",
+            [
+                "GIPER_Na"
+            ]
+        ],
+        [
+            "GB",
+            [
+                "NOT_NA_2_n"
+            ]
+        ],
+        [
+            "n_p_ecg_p_09",
+            [
+                "ANT_CA_S_n"
+            ]
+        ],
+        [
+            "K_BLOOD",
+            [
+                "FIB_G_POST"
+            ]
+        ],
+        [
+            "fibr_ter_01",
+            [
+                "NOT_NA_2_n"
+            ]
+        ],
+        [
+            "NA_R_3_n",
+            [
+                "D_AD_KBRIG"
+            ]
+        ],
+        [
+            "GEPAR_S_n",
+            [
+                "n_p_ecg_p_11"
+            ]
+        ],
+        [
+            "AST_BLOOD",
+            [
+                "np10"
+            ]
+        ],
+        [
+            "n_p_ecg_p_06",
+            [
+                "endocr_01"
+            ]
+        ],
+        [
+            "ritm_ecg_p_06",
+            [
+                "K_SH_POST"
+            ]
+        ],
+        [
+            "n_r_ecg_p_08",
+            [
+                "ZSN_A"
+            ]
+        ],
+        [
+            "NOT_NA_3_n",
+            [
+                "zab_leg_01"
+            ]
+        ],
+        [
+            "NOT_NA_KB",
+            [
+                "D_AD_KBRIG"
+            ]
+        ],
+        [
+            "n_r_ecg_p_05",
+            [
+                "Na_BLOOD"
+            ]
+        ],
+        [
+            "SIM_GIPERT",
+            [
+                "n_p_ecg_p_03"
+            ]
+        ],
+        [
+            "n_p_ecg_p_04",
+            [
+                "NA_R_1_n"
+            ]
+        ],
+        [
+            "D_AD_ORIT",
+            [
+                "ritm_ecg_p_08"
+            ]
+        ],
+        [
+            "n_p_ecg_p_05",
+            [
+                "O_L_POST"
+            ]
+        ],
+        [
+            "np05",
+            [
+                "fibr_ter_08"
+            ]
+        ],
+        [
+            "n_p_ecg_p_10",
+            [
+                "nr07"
+            ]
+        ],
+        [
+            "LID_S_n",
+            [
+                "B_BLOK_S_n"
+            ]
+        ],
+        [
+            "lat_im",
+            [
+                "NITR_S"
+            ]
+        ],
+        [
+            "nr04",
+            [
+                "NITR_S"
+            ]
+        ],
+        [
+            "zab_leg_06",
+            [
+                "fibr_ter_05"
+            ]
+        ],
+        [
+            "ALT_BLOOD",
+            [
+                "NA_R_1_n"
+            ]
+        ],
+        [
+            "zab_leg_04",
+            [
+                "fibr_ter_01"
+            ]
+        ],
+        [
+            "np09",
+            [
+                "nr04"
+            ]
+        ],
+        [
+            "ant_im",
+            [
+                "fibr_ter_05"
+            ]
+        ],
+        [
+            "DLIT_AG",
+            [
+                "n_p_ecg_p_01"
+            ]
+        ],
+        [
+            "fibr_ter_02",
+            [
+                "n_r_ecg_p_02"
+            ]
+        ],
+        [
+            "TIKL_S_n",
+            [
+                "ritm_ecg_p_01"
+            ]
+        ],
+        [
+            "zab_leg_02",
+            [
+                "zab_leg_06"
+            ]
+        ],
+        [
+            "zab_leg_03",
+            [
+                "ROE"
+            ]
+        ],
+        [
+            "ritm_ecg_p_04",
+            [
+                "nr04"
+            ]
+        ],
+        [
+            "AGE",
+            [
+                "GEPAR_S_n"
+            ]
+        ]
+    ],
+    "conditional_probabilities": {
+        "Na_BLOOD": [
+            0.0,
+            0.011627970665996417,
+            0.013863183117905615,
+            0.0,
+            0.094967996253281,
+            0.2213544345634839,
+            0.015308831215989235,
+            0.013525890217833632,
+            0.0955646044616539,
+            0.036161812800000116,
+            0.010443063893675924,
+            0.17721598072352476,
+            0.011168809147482783,
+            0.007944678456981151,
+            0.057880730514780085,
+            0.0,
+            0.030747004455542157,
+            0.15021993063906697,
+            0.025321570236732587,
+            0.026683508636069855
+        ],
+        "R_AB_1_n": {
+            "[0]": [
+                0.5,
+                0.5
+            ],
+            "[1]": [
+                1.0,
+                0.0
+            ],
+            "[2]": [
+                0.682437829631121,
+                0.31756217036887896
+            ],
+            "[3]": [
+                0.5,
+                0.5
+            ],
+            "[4]": [
+                1.0,
+                0.0
+            ],
+            "[5]": [
+                0.0,
+                1.0
+            ],
+            "[6]": [
+                0.344291367374433,
+                0.655708632625567
+            ],
+            "[7]": [
+                1.0,
+                0.0
+            ],
+            "[8]": [
+                0.7730136063906999,
+                0.22698639360930015
+            ],
+            "[9]": [
+                0.0,
+                1.0
+            ],
+            "[10]": [
+                1.0,
+                0.0
+            ],
+            "[11]": [
+                0.0,
+                1.0
+            ],
+            "[12]": [
+                0.0,
+                1.0
+            ],
+            "[13]": [
+                0.0,
+                1.0
+            ],
+            "[14]": [
+                1.0,
+                0.0
+            ],
+            "[15]": [
+                0.5,
+                0.5
+            ],
+            "[16]": [
+                0.3816990390529222,
+                0.6183009609470779
+            ],
+            "[17]": [
+                0.7131887864733212,
+                0.2868112135266789
+            ],
+            "[18]": [
+                0.40312501980282167,
+                0.5968749801971783
+            ],
+            "[19]": [
+                0.9177684874829997,
+                0.08223151251700027
+            ]
+        },
+        "n_r_ecg_p_02": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "inf_im": {
+            "[0]": [
+                0.8952564308995481,
+                0.10474356910045192,
+                0.0,
+                0.0
+            ],
+            "[1]": [
+                0.0,
+                0.2148962002352814,
+                0.0,
+                0.7851037997647187
+            ],
+            "[2]": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "[3]": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "[4]": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "[5]": [
+                0.4193805050503706,
+                0.0,
+                0.5806194949496293,
+                0.0
+            ],
+            "[6]": [
+                0.21858633799327773,
+                0.0,
+                0.6971314736999429,
+                0.08428218830677942
+            ],
+            "[7]": [
+                0.0,
+                0.21664754118217427,
+                0.7510206428685477,
+                0.03233181594927801
+            ],
+            "[8]": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "[9]": [
+                0.0,
+                0.0,
+                0.8306887577851372,
+                0.1693112422148628
+            ],
+            "[10]": [
+                0.0,
+                0.0,
+                0.6714268900733853,
+                0.3285731099266147
+            ],
+            "[11]": [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            "[12]": [
+                0.5323683507217158,
+                0.14653030886464305,
+                0.32110134041364113,
+                0.0
+            ],
+            "[13]": [
+                0.7999940178780646,
+                0.0,
+                0.20000598212193546,
+                0.0
+            ],
+            "[14]": [
+                0.0,
+                0.0,
+                0.3642814213183903,
+                0.6357185786816096
+            ],
+            "[15]": [
+                0.6767405552506814,
+                0.06793653174807877,
+                0.25532291300123977,
+                0.0
+            ],
+            "[16]": [
+                0.0,
+                0.1405764381197452,
+                0.6496329602433147,
+                0.20979060163694
+            ],
+            "[17]": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "[18]": [
+                0.7667914831966764,
+                0.0,
+                0.23320851680332352,
+                0.0
+            ],
+            "[19]": [
+                0.8548300140672187,
+                0.0,
+                0.14516998593278127,
+                0.0
+            ]
+        },
+        "D_AD_KBRIG": {
+            "[0]": [
+                0.029718417220680134,
+                0.0,
+                0.0,
+                0.0,
+                0.013129636122252661,
+                0.11073866772185699,
+                0.05281477753242331,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.08003129494174696,
+                0.020565137248981243,
+                0.07717135830466543,
+                0.24849114630027108,
+                0.12998737015980955,
+                0.050692342248739246,
+                0.06798721729620419,
+                0.017059391126908064,
+                0.10161324377546108
+            ],
+            "[1]": [
+                0.0,
+                0.0,
+                0.27414063135601624,
+                0.016521199393749502,
+                0.050195349869506155,
+                0.0,
+                0.021942956561874265,
+                0.0,
+                0.0,
+                0.018473556172374776,
+                0.0,
+                0.0,
+                0.0,
+                0.0020202305680255034,
+                0.0,
+                0.06370103113228893,
+                0.4125272700550849,
+                0.0,
+                0.14047777489107965,
+                0.0
+            ],
+            "[2]": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.4280387207695537,
+                0.0,
+                0.0,
+                0.03288124195510875,
+                0.0,
+                0.3741041785520938,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.16497585872324383
+            ],
+            "[3]": [
+                0.07963259657082883,
+                0.03492296531439555,
+                0.055839885037482516,
+                0.0,
+                0.0,
+                0.12286479302941673,
+                0.0,
+                0.0,
+                0.07939387307434816,
+                0.012525295030690496,
+                0.19735503489831455,
+                0.0,
+                0.0,
+                0.0,
+                0.011638814634291613,
+                0.0,
+                0.0,
+                0.16809644464832119,
+                0.2377302977619103,
+                0.0
+            ]
+        },
+        "n_r_ecg_p_09": {
+            "[0]": [
+                0.0,
+                1.0
+            ],
+            "[1]": [
+                0.0,
+                1.0
+            ],
+            "[2]": [
+                0.959214046578575,
+                0.040785953421425096
+            ],
+            "[3]": [
+                0.5,
+                0.5
+            ]
+        },
+        "ritm_ecg_p_08": {
+            "[0]": [
+                0.0,
+                1.0
+            ]
+        },
+        "ROE": {
+            "[0]": [
+                0.1263189890623933,
+                0.13083890002595014,
+                0.1624407061962846,
+                0.0,
+                0.0,
+                0.10107102243411124,
+                0.0004186381255701453,
+                0.0,
+                0.0,
+                0.10003426379814842,
+                0.048614715367555156,
+                0.0,
+                0.24111625534097605,
+                0.0,
+                0.0,
+                0.0,
+                0.03856040424113739,
+                0.030622010563306868,
+                0.015539747908422066,
+                0.004424346936144656
+            ],
+            "[1]": [
+                0.016101546860441414,
+                0.012598057975174883,
+                0.007319188910907881,
+                0.0,
+                0.02263275772509233,
+                0.011508989241952945,
+                0.20216898138401876,
+                0.0,
+                0.0,
+                0.018212454389916862,
+                0.0,
+                0.038714612743674326,
+                0.0,
+                0.06242217268194286,
+                0.04893544637496675,
+                0.398415611562909,
+                0.07385897486411855,
+                0.0517064849688129,
+                0.035404720316070636,
+                0.0
+            ]
+        },
+        "endocr_01": {
+            "[0]": [
+                0.0,
+                1.0
+            ]
+        },
+        "IM_PG_P": {
+            "[0]": [
+                0.8530732307955284,
+                0.14692676920447156
+            ],
+            "[1]": [
+                0.5,
+                0.5
+            ],
+            "[2]": [
+                0.0,
+                1.0
+            ],
+            "[3]": [
+                1.0,
+                0.0
+            ],
+            "[4]": [
+                0.5751035518533284,
+                0.4248964481466717
+            ],
+            "[5]": [
+                0.5,
+                0.5
+            ],
+            "[6]": [
+                0.5,
+                0.5
+            ],
+            "[7]": [
+                0.5,
+                0.5
+            ],
+            "[8]": [
+                1.0,
+                0.0
+            ],
+            "[9]": [
+                0.5,
+                0.5
+            ],
+            "[10]": [
+                1.0,
+                0.0
+            ],
+            "[11]": [
+                1.0,
+                0.0
+            ],
+            "[12]": [
+                0.5419440127948194,
+                0.4580559872051805
+            ],
+            "[13]": [
+                0.5,
+                0.5
+            ],
+            "[14]": [
+                0.5,
+                0.5
+            ],
+            "[15]": [
+                0.0,
+                1.0
+            ],
+            "[16]": [
+                0.0,
+                1.0
+            ],
+            "[17]": [
+                0.0,
+                1.0
+            ],
+            "[18]": [
+                0.18822181438704655,
+                0.8117781856129535
+            ],
+            "[19]": [
+                0.07423084631731577,
+                0.9257691536826842
+            ]
+        },
+        "S_AD_KBRIG": {
+            "[0]": [
+                0.0,
+                0.08491753356259367,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.07980420837579413,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.21299954003648458,
+                0.0,
+                0.0,
+                0.27518248279391133,
+                0.16387974396802174,
+                0.13068406200386595,
+                0.0,
+                0.052532429259328696,
+                0.0
+            ],
+            "[1]": [
+                0.0,
+                0.013038617326879392,
+                0.0,
+                0.0,
+                0.0,
+                0.3264462067839698,
+                0.13673738160070303,
+                0.0,
+                0.032686775468338425,
+                0.12874511725661444,
+                0.0,
+                0.1678512137132698,
+                0.00783483507772901,
+                0.026470895602261037,
+                0.0,
+                0.0,
+                0.07967077104135753,
+                0.0805181861288777,
+                0.0,
+                0.0
+            ],
+            "[2]": [
+                0.06256168424289395,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.08953863352918964,
+                0.0,
+                0.26266754240330303,
+                0.013154246947796088,
+                0.13674239489151885,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.34649512292569057,
+                0.030862491320601863,
+                0.0,
+                0.05797788373900588
+            ],
+            "[3]": [
+                0.0,
+                0.0,
+                0.0,
+                0.25785691839548963,
+                0.0,
+                0.0,
+                0.0,
+                0.035463211334388185,
+                0.0,
+                0.1371562346503637,
+                0.11013799582865663,
+                0.0,
+                0.29385942121301606,
+                0.13752343919151466,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.02800277938657107,
+                0.0
+            ]
+        },
+        "nr01": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ],
+            "[2]": [
+                1.0
+            ],
+            "[3]": [
+                1.0
+            ],
+            "[4]": [
+                1.0
+            ],
+            "[5]": [
+                1.0
+            ],
+            "[6]": [
+                1.0
+            ],
+            "[7]": [
+                1.0
+            ],
+            "[8]": [
+                1.0
+            ],
+            "[9]": [
+                1.0
+            ],
+            "[10]": [
+                1.0
+            ],
+            "[11]": [
+                1.0
+            ],
+            "[12]": [
+                1.0
+            ],
+            "[13]": [
+                1.0
+            ],
+            "[14]": [
+                1.0
+            ],
+            "[15]": [
+                1.0
+            ],
+            "[16]": [
+                1.0
+            ],
+            "[17]": [
+                1.0
+            ],
+            "[18]": [
+                1.0
+            ],
+            "[19]": [
+                1.0
+            ]
+        },
+        "np10": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ],
+            "[2]": [
+                1.0
+            ],
+            "[3]": [
+                1.0
+            ],
+            "[4]": [
+                1.0
+            ],
+            "[5]": [
+                1.0
+            ],
+            "[6]": [
+                1.0
+            ],
+            "[7]": [
+                1.0
+            ],
+            "[8]": [
+                1.0
+            ],
+            "[9]": [
+                1.0
+            ],
+            "[10]": [
+                1.0
+            ],
+            "[11]": [
+                1.0
+            ],
+            "[12]": [
+                1.0
+            ],
+            "[13]": [
+                1.0
+            ],
+            "[14]": [
+                1.0
+            ],
+            "[15]": [
+                1.0
+            ],
+            "[16]": [
+                1.0
+            ],
+            "[17]": [
+                1.0
+            ],
+            "[18]": [
+                1.0
+            ],
+            "[19]": [
+                1.0
+            ]
+        },
+        "FK_STENOK": {
+            "[0]": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "[1]": [
+                0.528887642322323,
+                0.0,
+                0.47111235767767706
+            ]
+        },
+        "SVT_POST": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "K_SH_POST": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "n_r_ecg_p_10": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "NOT_NA_1_n": {
+            "[0]": [
+                0.0,
+                1.0
+            ],
+            "[1]": [
+                0.30977382869036935,
+                0.6902261713096306
+            ]
+        },
+        "nr07": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "FIB_G_POST": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "n_p_ecg_p_11": {
+            "[0]": [
+                1.0,
+                0.0
+            ],
+            "[1]": [
+                1.0,
+                0.0
+            ],
+            "[2]": [
+                0.6251055357644495,
+                0.3748944642355506
+            ],
+            "[3]": [
+                0.5,
+                0.5
+            ]
+        },
+        "n_p_ecg_p_01": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "n_p_ecg_p_03": {
+            "[0]": [
+                0.06624079963272557,
+                0.9337592003672744
+            ],
+            "[1]": [
+                0.5,
+                0.5
+            ],
+            "[2]": [
+                0.0,
+                1.0
+            ],
+            "[3]": [
+                0.5,
+                0.5
+            ],
+            "[4]": [
+                0.5,
+                0.5
+            ],
+            "[5]": [
+                0.5,
+                0.5
+            ],
+            "[6]": [
+                1.0,
+                0.0
+            ],
+            "[7]": [
+                0.16157689408839893,
+                0.8384231059116011
+            ],
+            "[8]": [
+                0.5,
+                0.5
+            ],
+            "[9]": [
+                0.0,
+                1.0
+            ],
+            "[10]": [
+                0.5,
+                0.5
+            ],
+            "[11]": [
+                1.0,
+                0.0
+            ],
+            "[12]": [
+                0.5986131087824799,
+                0.40138689121752014
+            ],
+            "[13]": [
+                0.0,
+                1.0
+            ],
+            "[14]": [
+                0.0,
+                1.0
+            ],
+            "[15]": [
+                0.0,
+                1.0
+            ],
+            "[16]": [
+                1.0,
+                0.0
+            ],
+            "[17]": [
+                0.5,
+                0.5
+            ],
+            "[18]": [
+                0.7083724809786063,
+                0.2916275190213937
+            ],
+            "[19]": [
+                0.007800711036619391,
+                0.9921992889633806
+            ]
+        },
+        "n_r_ecg_p_01": {
+            "[0]": [
+                0.5,
+                0.5
+            ],
+            "[1]": [
+                1.0,
+                0.0
+            ]
+        },
+        "n_p_ecg_p_08": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ],
+            "[2]": [
+                1.0
+            ],
+            "[3]": [
+                1.0
+            ],
+            "[4]": [
+                1.0
+            ],
+            "[5]": [
+                1.0
+            ],
+            "[6]": [
+                1.0
+            ],
+            "[7]": [
+                1.0
+            ],
+            "[8]": [
+                1.0
+            ],
+            "[9]": [
+                1.0
+            ],
+            "[10]": [
+                1.0
+            ],
+            "[11]": [
+                1.0
+            ],
+            "[12]": [
+                1.0
+            ],
+            "[13]": [
+                1.0
+            ],
+            "[14]": [
+                1.0
+            ],
+            "[15]": [
+                1.0
+            ],
+            "[16]": [
+                1.0
+            ],
+            "[17]": [
+                1.0
+            ],
+            "[18]": [
+                1.0
+            ],
+            "[19]": [
+                1.0
+            ]
+        },
+        "nr11": {
+            "[0]": [
+                0.5,
+                0.5
+            ]
+        },
+        "np04": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ],
+            "[2]": [
+                1.0
+            ],
+            "[3]": [
+                1.0
+            ],
+            "[4]": [
+                1.0
+            ],
+            "[5]": [
+                1.0
+            ],
+            "[6]": [
+                1.0
+            ],
+            "[7]": [
+                1.0
+            ],
+            "[8]": [
+                1.0
+            ],
+            "[9]": [
+                1.0
+            ],
+            "[10]": [
+                1.0
+            ],
+            "[11]": [
+                1.0
+            ],
+            "[12]": [
+                1.0
+            ],
+            "[13]": [
+                1.0
+            ],
+            "[14]": [
+                1.0
+            ],
+            "[15]": [
+                1.0
+            ],
+            "[16]": [
+                1.0
+            ],
+            "[17]": [
+                1.0
+            ],
+            "[18]": [
+                1.0
+            ],
+            "[19]": [
+                1.0
+            ]
+        },
+        "post_im": {
+            "[0]": [
+                0.5324822271170931,
+                0.46751777288290697
+            ],
+            "[1]": [
+                0.4721727696904926,
+                0.5278272303095074
+            ]
+        },
+        "NA_R_2_n": {
+            "[0]": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "[1]": [
+                0.0,
+                1.0,
+                0.0
+            ]
+        },
+        "NOT_NA_2_n": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "np08": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ],
+            "[2]": [
+                1.0
+            ],
+            "[3]": [
+                1.0
+            ],
+            "[4]": [
+                1.0
+            ],
+            "[5]": [
+                1.0
+            ],
+            "[6]": [
+                1.0
+            ],
+            "[7]": [
+                1.0
+            ],
+            "[8]": [
+                1.0
+            ],
+            "[9]": [
+                1.0
+            ],
+            "[10]": [
+                1.0
+            ],
+            "[11]": [
+                1.0
+            ],
+            "[12]": [
+                1.0
+            ],
+            "[13]": [
+                1.0
+            ],
+            "[14]": [
+                1.0
+            ],
+            "[15]": [
+                1.0
+            ],
+            "[16]": [
+                1.0
+            ],
+            "[17]": [
+                1.0
+            ],
+            "[18]": [
+                1.0
+            ],
+            "[19]": [
+                1.0
+            ]
+        },
+        "ritm_ecg_p_02": {
+            "[0]": [
+                0.0,
+                1.0
+            ],
+            "[1]": [
+                0.5,
+                0.5
+            ]
+        },
+        "ritm_ecg_p_01": {
+            "[0]": [
+                0.5,
+                0.5
+            ],
+            "[1]": [
+                1.0,
+                0.0
+            ]
+        },
+        "GT_POST": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "ASP_S_n": {
+            "[0]": [
+                0.2271014243992767,
+                0.7728985756007233
+            ],
+            "[1]": [
+                0.0,
+                1.0
+            ],
+            "[2]": [
+                0.0,
+                1.0
+            ],
+            "[3]": [
+                1.0,
+                0.0
+            ],
+            "[4]": [
+                0.5,
+                0.5
+            ],
+            "[5]": [
+                1.0,
+                0.0
+            ],
+            "[6]": [
+                0.9433491199232572,
+                0.05665088007674275
+            ],
+            "[7]": [
+                1.0,
+                0.0
+            ],
+            "[8]": [
+                0.0,
+                1.0
+            ],
+            "[9]": [
+                0.0,
+                1.0
+            ],
+            "[10]": [
+                0.0,
+                1.0
+            ],
+            "[11]": [
+                0.5,
+                0.5
+            ],
+            "[12]": [
+                0.10062120111555914,
+                0.8993787988844409
+            ],
+            "[13]": [
+                0.0,
+                1.0
+            ],
+            "[14]": [
+                0.0,
+                1.0
+            ],
+            "[15]": [
+                0.0,
+                1.0
+            ],
+            "[16]": [
+                1.0,
+                0.0
+            ],
+            "[17]": [
+                0.5,
+                0.5
+            ],
+            "[18]": [
+                0.0,
+                1.0
+            ],
+            "[19]": [
+                1.0,
+                0.0
+            ]
+        },
+        "TIME_B_S": {
+            "[0]": [
+                0.036135623839954445,
+                0.0,
+                0.13688633162316932,
+                0.22635144154023992,
+                0.0,
+                0.0,
+                0.6006266029966363,
+                0.0
+            ],
+            "[1]": [
+                0.0,
+                0.43911035415036487,
+                0.22943041119911523,
+                0.0,
+                0.2546630207275584,
+                0.07679621392296142,
+                0.0,
+                0.0
+            ]
+        },
+        "fibr_ter_06": {
+            "[0]": [
+                1.0,
+                0.0
+            ],
+            "[1]": [
+                0.0,
+                1.0
+            ],
+            "[2]": [
+                0.0,
+                1.0
+            ],
+            "[3]": [
+                0.5,
+                0.5
+            ],
+            "[4]": [
+                0.5,
+                0.5
+            ],
+            "[5]": [
+                0.744227860160113,
+                0.25577213983988695
+            ],
+            "[6]": [
+                0.5,
+                0.5
+            ],
+            "[7]": [
+                0.0,
+                1.0
+            ],
+            "[8]": [
+                0.5,
+                0.5
+            ],
+            "[9]": [
+                0.5,
+                0.5
+            ],
+            "[10]": [
+                1.0,
+                0.0
+            ],
+            "[11]": [
+                0.0,
+                1.0
+            ],
+            "[12]": [
+                0.5,
+                0.5
+            ],
+            "[13]": [
+                0.0,
+                1.0
+            ],
+            "[14]": [
+                0.0,
+                1.0
+            ],
+            "[15]": [
+                1.0,
+                0.0
+            ],
+            "[16]": [
+                0.5,
+                0.5
+            ],
+            "[17]": [
+                1.0,
+                0.0
+            ],
+            "[18]": [
+                1.0,
+                0.0
+            ],
+            "[19]": [
+                0.5,
+                0.5
+            ]
+        },
+        "zab_leg_01": {
+            "[0]": [
+                0.0,
+                1.0
+            ],
+            "[1]": [
+                0.0,
+                1.0
+            ]
+        },
+        "nr02": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "B_BLOK_S_n": {
+            "[0]": [
+                0.5,
+                0.5
+            ]
+        },
+        "GIPER_Na": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "np07": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "fibr_ter_05": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ],
+            "[2]": [
+                1.0
+            ],
+            "[3]": [
+                1.0
+            ],
+            "[4]": [
+                1.0
+            ],
+            "[5]": [
+                1.0
+            ],
+            "[6]": [
+                1.0
+            ],
+            "[7]": [
+                1.0
+            ],
+            "[8]": [
+                1.0
+            ],
+            "[9]": [
+                1.0
+            ],
+            "[10]": [
+                1.0
+            ],
+            "[11]": [
+                1.0
+            ],
+            "[12]": [
+                1.0
+            ],
+            "[13]": [
+                1.0
+            ],
+            "[14]": [
+                1.0
+            ],
+            "[15]": [
+                1.0
+            ],
+            "[16]": [
+                1.0
+            ],
+            "[17]": [
+                1.0
+            ],
+            "[18]": [
+                1.0
+            ],
+            "[19]": [
+                1.0
+            ]
+        },
+        "endocr_02": {
+            "[0]": [
+                0.5,
+                0.5
+            ]
+        },
+        "NITR_S": {
+            "[0]": [
+                0.7085557820081064,
+                0.2914442179918935
+            ],
+            "[1]": [
+                1.0,
+                0.0
+            ]
+        },
+        "np01": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "nr08": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "SEX": {
+            "[0]": [
+                0.6773426748106752,
+                0.3226573251893248
+            ],
+            "[1]": [
+                0.33093093843925175,
+                0.6690690615607483
+            ]
+        },
+        "ritm_ecg_p_07": {
+            "[0]": [
+                0.7371179981939451,
+                0.2628820018060549
+            ],
+            "[1]": [
+                1.0,
+                0.0
+            ]
+        },
+        "fibr_ter_08": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "S_AD_ORIT": {
+            "[0]": [
+                0.0006397563944171239,
+                0.14677766052562943,
+                0.16693961377932265,
+                0.06295738056533172,
+                0.004724340721142392,
+                0.2509441817410944,
+                0.0,
+                0.0,
+                0.019886332532374353,
+                0.020981345184481855,
+                0.0,
+                0.0,
+                0.0,
+                0.04691031177482264,
+                0.20274483760401513,
+                0.03944383318298442,
+                0.03088001906003786,
+                0.00617038693434608,
+                0.0,
+                0.0
+            ],
+            "[1]": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.21548638674361642,
+                0.12562484748589223,
+                0.0,
+                0.0,
+                0.0753101281929698,
+                0.18156241835841685,
+                0.0,
+                0.0,
+                0.0016707473473592308,
+                0.40034547187174546,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        "endocr_03": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "R_AB_3_n": {
+            "[0]": [
+                0.0,
+                0.9796250325920632,
+                0.02037496740793678
+            ]
+        },
+        "L_BLOOD": {
+            "[0]": [
+                0.11926419072495785,
+                0.0,
+                0.0,
+                0.1200291940975837,
+                0.0,
+                0.0,
+                0.0,
+                0.005424125406352381,
+                0.010554888788997772,
+                0.0,
+                0.2659038604642062,
+                0.0,
+                0.0,
+                0.04533203960373015,
+                0.11522114084090135,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.3182705600732707
+            ]
+        },
+        "STENOK_AN": {
+            "[0]": [
+                0.0,
+                0.0,
+                0.41548052026700355,
+                0.4508775012637576,
+                0.05528770990221874,
+                0.07835426856702,
+                0.0
+            ]
+        },
+        "NA_R_1_n": {
+            "[0]": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "[1]": [
+                0.867045843503852,
+                0.13295415649614803,
+                0.0
+            ]
+        },
+        "n_p_ecg_p_12": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "IBS_POST": {
+            "[0]": [
+                0.12701413835583852,
+                0.0,
+                0.8729858616441615
+            ]
+        },
+        "MP_TP_POST": {
+            "[0]": [
+                0.0,
+                1.0
+            ],
+            "[1]": [
+                1.0,
+                0.0
+            ]
+        },
+        "n_r_ecg_p_06": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ],
+            "[2]": [
+                1.0
+            ],
+            "[3]": [
+                1.0
+            ],
+            "[4]": [
+                1.0
+            ],
+            "[5]": [
+                1.0
+            ],
+            "[6]": [
+                1.0
+            ],
+            "[7]": [
+                1.0
+            ],
+            "[8]": [
+                1.0
+            ],
+            "[9]": [
+                1.0
+            ],
+            "[10]": [
+                1.0
+            ],
+            "[11]": [
+                1.0
+            ],
+            "[12]": [
+                1.0
+            ],
+            "[13]": [
+                1.0
+            ],
+            "[14]": [
+                1.0
+            ],
+            "[15]": [
+                1.0
+            ],
+            "[16]": [
+                1.0
+            ],
+            "[17]": [
+                1.0
+            ],
+            "[18]": [
+                1.0
+            ],
+            "[19]": [
+                1.0
+            ]
+        },
+        "nr03": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "ANT_CA_S_n": {
+            "[0]": [
+                0.5043610261495576,
+                0.4956389738504425
+            ]
+        },
+        "INF_ANAM": {
+            "[0]": [
+                0.7008517490624605,
+                0.2991482509375396
+            ],
+            "[1]": [
+                0.3597880621729572,
+                0.6402119378270427
+            ],
+            "[2]": [
+                1.0,
+                0.0
+            ],
+            "[3]": [
+                0.7430758953637544,
+                0.2569241046362456
+            ],
+            "[4]": [
+                1.0,
+                0.0
+            ],
+            "[5]": [
+                0.0,
+                1.0
+            ],
+            "[6]": [
+                1.0,
+                0.0
+            ],
+            "[7]": [
+                0.0,
+                1.0
+            ],
+            "[8]": [
+                0.8999992148770944,
+                0.1000007851229055
+            ],
+            "[9]": [
+                1.0,
+                0.0
+            ],
+            "[10]": [
+                0.8208148236056139,
+                0.17918517639438616
+            ],
+            "[11]": [
+                0.5,
+                0.5
+            ],
+            "[12]": [
+                0.32271078026345007,
+                0.67728921973655
+            ],
+            "[13]": [
+                1.0,
+                0.0
+            ],
+            "[14]": [
+                1.0,
+                0.0
+            ],
+            "[15]": [
+                1.0,
+                0.0
+            ],
+            "[16]": [
+                0.5,
+                0.5
+            ],
+            "[17]": [
+                0.5,
+                0.5
+            ],
+            "[18]": [
+                0.12085275283864857,
+                0.8791472471613514
+            ],
+            "[19]": [
+                0.5312857612487595,
+                0.4687142387512405
+            ]
+        },
+        "fibr_ter_07": {
+            "[0]": [
+                0.0,
+                1.0
+            ],
+            "[1]": [
+                0.5,
+                0.5
+            ],
+            "[2]": [
+                0.5,
+                0.5
+            ],
+            "[3]": [
+                0.05061843464817221,
+                0.9493815653518278
+            ],
+            "[4]": [
+                0.37996242025421456,
+                0.6200375797457855
+            ],
+            "[5]": [
+                0.0,
+                1.0
+            ],
+            "[6]": [
+                0.5,
+                0.5
+            ],
+            "[7]": [
+                0.0,
+                1.0
+            ],
+            "[8]": [
+                0.6190616758163292,
+                0.38093832418367074
+            ],
+            "[9]": [
+                1.0,
+                0.0
+            ],
+            "[10]": [
+                0.0,
+                1.0
+            ],
+            "[11]": [
+                0.10381913788186536,
+                0.8961808621181346
+            ],
+            "[12]": [
+                1.0,
+                0.0
+            ],
+            "[13]": [
+                0.0,
+                1.0
+            ],
+            "[14]": [
+                1.0,
+                0.0
+            ],
+            "[15]": [
+                1.0,
+                0.0
+            ],
+            "[16]": [
+                1.0,
+                0.0
+            ],
+            "[17]": [
+                0.2328278959202954,
+                0.7671721040797046
+            ],
+            "[18]": [
+                0.0043161368586930255,
+                0.9956838631413069
+            ],
+            "[19]": [
+                0.7159084232646541,
+                0.2840915767353459
+            ]
+        },
+        "ZSN_A": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "O_L_POST": {
+            "[0]": [
+                1.0,
+                0.0
+            ]
+        },
+        "GB": {
+            "[0]": [
+                0.0,
+                1.0,
+                0.0
+            ]
+        },
+        "n_p_ecg_p_09": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "K_BLOOD": {
+            "[0]": [
+                0.0,
+                0.0,
+                0.08338853423193025,
+                3.528103492004962e-05,
+                0.01857248298719647,
+                0.0,
+                0.0,
+                0.0075783261084976595,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.15971140312902476,
+                0.4429207789350319,
+                0.14645137031578123,
+                0.05577316556588004,
+                0.07194524533257197,
+                0.013623412359165636,
+                0.0
+            ]
+        },
+        "fibr_ter_01": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "NA_R_3_n": {
+            "[0]": [
+                0.5,
+                0.5
+            ],
+            "[1]": [
+                0.6600363518702228,
+                0.33996364812977725
+            ],
+            "[2]": [
+                0.5,
+                0.5
+            ],
+            "[3]": [
+                0.6847171190500545,
+                0.3152828809499454
+            ],
+            "[4]": [
+                1.0,
+                0.0
+            ],
+            "[5]": [
+                0.0,
+                1.0
+            ],
+            "[6]": [
+                0.0,
+                1.0
+            ],
+            "[7]": [
+                1.0,
+                0.0
+            ],
+            "[8]": [
+                0.0,
+                1.0
+            ],
+            "[9]": [
+                1.0,
+                0.0
+            ],
+            "[10]": [
+                0.2406507282257281,
+                0.759349271774272
+            ],
+            "[11]": [
+                1.0,
+                0.0
+            ],
+            "[12]": [
+                1.0,
+                0.0
+            ],
+            "[13]": [
+                1.0,
+                0.0
+            ],
+            "[14]": [
+                1.0,
+                0.0
+            ],
+            "[15]": [
+                0.5,
+                0.5
+            ],
+            "[16]": [
+                1.0,
+                0.0
+            ],
+            "[17]": [
+                0.0,
+                1.0
+            ],
+            "[18]": [
+                1.0,
+                0.0
+            ],
+            "[19]": [
+                0.5,
+                0.5
+            ]
+        },
+        "GEPAR_S_n": {
+            "[0]": [
+                0.5,
+                0.5
+            ],
+            "[1]": [
+                1.0,
+                0.0
+            ]
+        },
+        "AST_BLOOD": {
+            "[0]": [
+                0.028437634773798192,
+                0.12223131200307101,
+                0.0031391046771845213,
+                0.07167532185493465,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.07276049150494797,
+                0.0,
+                0.028147972521301082,
+                0.0,
+                0.02070573325382896,
+                0.24094766157199793,
+                0.02095532338381721,
+                0.0,
+                0.33976973587549114,
+                0.0,
+                0.05122970857962731
+            ]
+        },
+        "n_p_ecg_p_06": {
+            "[0]": [
+                0.0,
+                1.0
+            ],
+            "[1]": [
+                1.0,
+                0.0
+            ]
+        },
+        "ritm_ecg_p_06": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "n_r_ecg_p_08": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "NOT_NA_3_n": {
+            "[0]": [
+                0.0,
+                1.0
+            ],
+            "[1]": [
+                0.2898052295919585,
+                0.7101947704080416
+            ]
+        },
+        "NOT_NA_KB": {
+            "[0]": [
+                0.004069645717480086,
+                0.99593035428252
+            ],
+            "[1]": [
+                0.0,
+                1.0
+            ],
+            "[2]": [
+                0.6420833294012767,
+                0.3579166705987234
+            ],
+            "[3]": [
+                0.8665330478363571,
+                0.13346695216364277
+            ],
+            "[4]": [
+                0.0,
+                1.0
+            ],
+            "[5]": [
+                0.0,
+                1.0
+            ],
+            "[6]": [
+                0.5,
+                0.5
+            ],
+            "[7]": [
+                0.6146558405764398,
+                0.38534415942356015
+            ],
+            "[8]": [
+                0.5,
+                0.5
+            ],
+            "[9]": [
+                1.0,
+                0.0
+            ],
+            "[10]": [
+                0.5,
+                0.5
+            ],
+            "[11]": [
+                0.0,
+                1.0
+            ],
+            "[12]": [
+                0.5,
+                0.5
+            ],
+            "[13]": [
+                1.0,
+                0.0
+            ],
+            "[14]": [
+                1.0,
+                0.0
+            ],
+            "[15]": [
+                1.0,
+                0.0
+            ],
+            "[16]": [
+                0.5,
+                0.5
+            ],
+            "[17]": [
+                0.642745272916284,
+                0.35725472708371603
+            ],
+            "[18]": [
+                0.7109993253382931,
+                0.28900067466170687
+            ],
+            "[19]": [
+                0.0,
+                1.0
+            ]
+        },
+        "n_r_ecg_p_05": {
+            "[0]": [
+                0.0,
+                1.0
+            ],
+            "[1]": [
+                0.0,
+                1.0
+            ],
+            "[2]": [
+                0.5,
+                0.5
+            ],
+            "[3]": [
+                0.6697695258896222,
+                0.3302304741103778
+            ],
+            "[4]": [
+                0.5220649665934409,
+                0.47793503340655913
+            ],
+            "[5]": [
+                0.0,
+                1.0
+            ],
+            "[6]": [
+                0.0,
+                1.0
+            ],
+            "[7]": [
+                1.0,
+                0.0
+            ],
+            "[8]": [
+                0.0,
+                1.0
+            ],
+            "[9]": [
+                0.3997225953827821,
+                0.600277404617218
+            ],
+            "[10]": [
+                0.5,
+                0.5
+            ],
+            "[11]": [
+                1.0,
+                0.0
+            ],
+            "[12]": [
+                1.0,
+                0.0
+            ],
+            "[13]": [
+                0.0,
+                1.0
+            ],
+            "[14]": [
+                1.0,
+                0.0
+            ],
+            "[15]": [
+                0.4818624422464107,
+                0.5181375577535894
+            ],
+            "[16]": [
+                0.5,
+                0.5
+            ],
+            "[17]": [
+                0.0,
+                1.0
+            ],
+            "[18]": [
+                0.0,
+                1.0
+            ],
+            "[19]": [
+                0.6315871026643612,
+                0.3684128973356387
+            ]
+        },
+        "SIM_GIPERT": {
+            "[0]": [
+                0.41102464402067973,
+                0.5889753559793203
+            ],
+            "[1]": [
+                0.5,
+                0.5
+            ]
+        },
+        "n_p_ecg_p_04": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ],
+            "[2]": [
+                1.0
+            ]
+        },
+        "D_AD_ORIT": {
+            "[0]": [
+                0.0,
+                0.0,
+                0.023199017996692578,
+                0.14522139376150175,
+                0.0,
+                0.018069124156294192,
+                0.0,
+                0.0,
+                0.00650667150512173,
+                0.3979989086629053,
+                0.0,
+                0.22270605528563828,
+                0.0,
+                0.0,
+                0.05120890802428052,
+                0.006102205504005916,
+                0.016744121542044615,
+                0.09421021825176046,
+                0.0180333753097546,
+                0.0
+            ],
+            "[1]": [
+                0.12053977304956785,
+                0.01160060380264418,
+                0.2524108278340942,
+                0.0,
+                0.11733887752323713,
+                0.0,
+                0.0,
+                0.04648018567448494,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.06272336887975546,
+                0.0,
+                0.3717875032976971,
+                0.0,
+                0.017118859938519054,
+                0.0,
+                0.0
+            ]
+        },
+        "n_p_ecg_p_05": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "np05": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "n_p_ecg_p_10": {
+            "[0]": [
+                0.5,
+                0.5
+            ]
+        },
+        "LID_S_n": {
+            "[0]": [
+                0.41174448574530065,
+                0.5882555142546992
+            ],
+            "[1]": [
+                0.0,
+                1.0
+            ]
+        },
+        "lat_im": {
+            "[0]": [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            "[1]": [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+            ]
+        },
+        "nr04": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "zab_leg_06": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "ALT_BLOOD": {
+            "[0]": [
+                0.05550389481682211,
+                0.0,
+                0.07626659093998966,
+                0.0,
+                0.0,
+                0.043044585704570607,
+                0.0,
+                0.0,
+                0.1468598465231231,
+                0.0037390188586410005,
+                0.0,
+                0.17379493232197632,
+                0.0,
+                0.05993849586291802,
+                0.1039000730873929,
+                0.15764289497517342,
+                0.0,
+                0.08076390771187042,
+                0.09854575919752241,
+                0.0
+            ],
+            "[1]": [
+                0.41293263327657476,
+                0.0006579893392135149,
+                0.23704157338139284,
+                0.0,
+                0.0569432459587879,
+                0.0,
+                0.07257113669573223,
+                0.0,
+                0.0,
+                0.0,
+                0.04281033012050569,
+                0.0741063086500244,
+                0.06631584552284414,
+                0.025502367601041683,
+                0.0,
+                0.0,
+                0.01111856945388287,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "[2]": [
+                0.08660062079679014,
+                0.0,
+                0.0,
+                0.03933719771922789,
+                0.0,
+                0.0,
+                0.05165688339666801,
+                0.1399291513839232,
+                0.1811482568942315,
+                0.0,
+                0.0,
+                0.0,
+                0.0970202459748658,
+                0.11190253414316041,
+                0.019097576399819568,
+                0.0,
+                0.03445029492746783,
+                0.0,
+                0.17071268797238937,
+                0.06814455039145627
+            ]
+        },
+        "zab_leg_04": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "np09": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "ant_im": {
+            "[0]": [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+            ]
+        },
+        "DLIT_AG": {
+            "[0]": [
+                0.3323023368853335,
+                0.201425641334884,
+                0.25934272028344846,
+                0.020166778301434946,
+                0.15450200218928892,
+                0.032260521005610276
+            ]
+        },
+        "fibr_ter_02": {
+            "[0]": [
+                1.0
+            ]
+        },
+        "TIKL_S_n": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ]
+        },
+        "zab_leg_02": {
+            "[0]": [
+                0.5,
+                0.5
+            ]
+        },
+        "zab_leg_03": {
+            "[0]": [
+                1.0
+            ],
+            "[1]": [
+                1.0
+            ],
+            "[2]": [
+                1.0
+            ],
+            "[3]": [
+                1.0
+            ],
+            "[4]": [
+                1.0
+            ],
+            "[5]": [
+                1.0
+            ],
+            "[6]": [
+                1.0
+            ],
+            "[7]": [
+                1.0
+            ],
+            "[8]": [
+                1.0
+            ],
+            "[9]": [
+                1.0
+            ],
+            "[10]": [
+                1.0
+            ],
+            "[11]": [
+                1.0
+            ],
+            "[12]": [
+                1.0
+            ],
+            "[13]": [
+                1.0
+            ],
+            "[14]": [
+                1.0
+            ],
+            "[15]": [
+                1.0
+            ],
+            "[16]": [
+                1.0
+            ],
+            "[17]": [
+                1.0
+            ],
+            "[18]": [
+                1.0
+            ],
+            "[19]": [
+                1.0
+            ]
+        },
+        "ritm_ecg_p_04": {
+            "[0]": [
+                0.5,
+                0.5
+            ]
+        },
+        "AGE": {
+            "[0]": [
+                0.0,
+                0.0,
+                0.010761059270154917,
+                0.2584058030146208,
+                0.16037629054784247,
+                0.0,
+                0.11272317712446593,
+                0.0,
+                0.10977611390167773,
+                0.0,
+                0.006028529298456386,
+                0.0,
+                0.07841444407270398,
+                0.0,
+                0.18717028735609387,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0763442954139839
+            ],
+            "[1]": [
+                0.0,
+                0.0,
+                0.08705472660297821,
+                0.0,
+                0.0,
+                0.006372804446301932,
+                0.10656725483325563,
+                0.016766251214110614,
+                0.0,
+                0.0,
+                0.0,
+                0.3980729807838671,
+                0.0582106125651006,
+                0.0,
+                0.08917936574883079,
+                0.14341415038802427,
+                0.06097738461648783,
+                0.033384468801043024,
+                0.0,
+                0.0
+            ]
+        }
+    }
+}

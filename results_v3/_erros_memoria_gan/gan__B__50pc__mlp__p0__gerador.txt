@@ -1,0 +1,94 @@
+{"discriminator_steps": 5}
+joblib.externals.loky.process_executor._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\joblib\externals\loky\backend\queues.py", line 159, in _feed
+    obj_ = dumps(obj, reducers=reducers)
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\joblib\externals\loky\backend\reduction.py", line 214, in dumps
+    dump(obj, buf, reducers=reducers, protocol=protocol)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\joblib\externals\loky\backend\reduction.py", line 207, in dump
+    _LokyPickler(file, reducers=reducers, protocol=protocol).dump(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\cloudpickle\cloudpickle.py", line 1313, in dump
+    return super().dump(obj)
+           ~~~~~~~~~~~~^^^^^
+MemoryError
+when serializing dict item 'state'
+when serializing tuple item 0
+when serializing numpy.random._mt19937.MT19937 state
+when serializing numpy.random._mt19937.MT19937 object
+when serializing tuple item 0
+when serializing numpy.random.mtrand.RandomState reconstructor arguments
+when serializing numpy.random.mtrand.RandomState object
+when serializing dict item 'reverse_transform'
+when serializing dict item 'random_states'
+when serializing rdt.transformers.numerical.ClusterBasedNormalizer state
+when serializing rdt.transformers.numerical.ClusterBasedNormalizer object
+when serializing tuple item 2
+when serializing ctgan.data_transformer.ColumnTransformInfo __new__ arguments
+when serializing ctgan.data_transformer.ColumnTransformInfo object
+when serializing list item 56
+when serializing dict item '_column_transform_info_list'
+when serializing ctgan.data_transformer.DataTransformer state
+when serializing ctgan.data_transformer.DataTransformer object
+when serializing tuple item 0
+when serializing method reconstructor arguments
+when serializing method object
+when serializing tuple item 0
+when serializing list item 0
+when serializing tuple item 0
+when serializing joblib.parallel.BatchedCalls reconstructor arguments
+when serializing joblib.parallel.BatchedCalls object
+when serializing dict item 'fn'
+when serializing joblib.externals.loky.process_executor._CallItem state
+when serializing joblib.externals.loky.process_executor._CallItem object
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\clara\Downloads\tcc-dados-sinteticos-main\tcc-dados-sinteticos-main\v3\run_5025.py", line 298, in executar_unidade
+    Xs, ys = ger.gerar(gp, prev)
+             ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\clara\Downloads\tcc-dados-sinteticos-main\tcc-dados-sinteticos-main\v3\run_5025.py", line 145, in gerar
+    self.modelos[k] = self.ajustar(params)
+                      ~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\clara\Downloads\tcc-dados-sinteticos-main\tcc-dados-sinteticos-main\v3\run_5025.py", line 206, in ajustar
+    warnings.simplefilter("ignore"); s.fit(Xc)
+                                     ~~~~~^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\sdv\single_table\base.py", line 779, in fit
+    self.fit_processed_data(processed_data)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\sdv\single_table\base.py", line 748, in fit_processed_data
+    self._fit(processed_data)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\sdv\single_table\ctgan.py", line 308, in _fit
+    self._model.fit(processed_data, discrete_columns=discrete_columns)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\ctgan\synthesizers\base.py", line 52, in wrapper
+    return function(self, *args, **kwargs)
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\ctgan\synthesizers\ctgan.py", line 345, in fit
+    train_data = self._transformer.transform(train_data)
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\ctgan\data_transformer.py", line 187, in transform
+    column_data_list = self._parallel_transform(raw_data, self._column_transform_info_list)
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\ctgan\data_transformer.py", line 172, in _parallel_transform
+    return Parallel(n_jobs=-1)(processes)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\joblib\parallel.py", line 2098, in __call__
+    return output if self.return_generator else list(output)
+                                                ~~~~^^^^^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\joblib\parallel.py", line 1704, in _get_outputs
+    yield from self._retrieve()
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\joblib\parallel.py", line 1806, in _retrieve
+    self._raise_error_fast()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\joblib\parallel.py", line 1885, in _raise_error_fast
+    error_job.get_result(self.timeout)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\joblib\parallel.py", line 780, in get_result
+    return self._return_or_raise()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\joblib\parallel.py", line 795, in _return_or_raise
+    raise self._result
+_pickle.PicklingError: Could not pickle the task to send it to the workers.

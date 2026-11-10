@@ -1,0 +1,68 @@
+{
+ "protocolo": "classe 1, partição 0; critério >= 50% de linhas válidas; ver docstring",
+ "llm": "distilgpt2",
+ "batch_size": 8,
+ "float_precision": 2,
+ "max_length_amostragem": 700,
+ "n_linhas_treino": 21,
+ "n_amostras": 60,
+ "versoes": {
+  "python": "3.14.0",
+  "sdv": "1.38.5",
+  "rdt": "1.22.0",
+  "ctgan": "0.12.1",
+  "torch": "2.11.0+cu128",
+  "scikit-learn": "1.9.1",
+  "imbalanced-learn": "0.14.2",
+  "numpy": "2.5.4",
+  "pandas": "2.3.3",
+  "be-great": "0.0.14",
+  "DataSynthesizer": "0.1.13"
+ },
+ "hash_script": "bfedafaf3df4f522",
+ "etapas": [
+  {
+   "epocas": 30,
+   "guided_sampling": false,
+   "tempo_treino_s": 283.2,
+   "tempo_amostragem_s": 166.8,
+   "vram_pico_torch_mb": 5626,
+   "vram_reservada_pico_mb": 9196,
+   "linhas_retornadas": 0,
+   "linhas_validas": 0,
+   "de": 60,
+   "taxa_validas": 0.0,
+   "passou": false,
+   "memoria": "RAM livre 3412 MB | virtual livre 3181 MB | VRAM livre 0 MB"
+  },
+  {
+   "epocas": 100,
+   "guided_sampling": false,
+   "tempo_treino_s": 848.4,
+   "tempo_amostragem_s": 141.2,
+   "vram_pico_torch_mb": 5628,
+   "vram_reservada_pico_mb": 9204,
+   "linhas_retornadas": 0,
+   "linhas_validas": 0,
+   "de": 60,
+   "taxa_validas": 0.0,
+   "passou": false,
+   "memoria": "RAM livre 3179 MB | virtual livre 3152 MB | VRAM livre 0 MB"
+  },
+  {
+   "epocas": 100,
+   "guided_sampling": true,
+   "tempo_treino_s": 654.2,
+   "tempo_amostragem_s": 491.0,
+   "vram_pico_torch_mb": 5628,
+   "vram_reservada_pico_mb": 9208,
+   "linhas_retornadas": 60,
+   "linhas_validas": 60,
+   "de": 60,
+   "taxa_validas": 1.0,
+   "passou": true,
+   "memoria": "RAM livre 3380 MB | virtual livre 3202 MB | VRAM livre 0 MB"
+  }
+ ],
+ "conclusao": "APROVADO na etapa 3 (100 épocas, guided=True)"
+}

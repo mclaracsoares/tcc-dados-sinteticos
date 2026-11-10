@@ -1,0 +1,81 @@
+﻿python.exe : W1020 22:56:24.229000 23416 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] 
+NOTE: Redirects are currently not supported in Windows or MacOs.
+No linha:1 caractere:539
++ ... _COUNT='2'; & C:\Users\clara\venv_tcc_gpu\Scripts\python.exe v3\great ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1020 22:56:24....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]
+Loading weights:  49%|████▊     | 37/76 [00:00<00:00, 367.74it/s]
+Loading weights:  97%|█████████▋| 74/76 [00:00<00:00, 293.37it/s]
+Loading weights: 100%|██████████| 76/76 [00:00<00:00, 310.44it/s]
+{
+ "tag": "t1v",
+ "prec": 2,
+ "temperatura": 1.0,
+ "epocas": 100,
+ "amostrador": "virgula",
+ "hash_script": "bfedafaf3df4f522",
+ "modelo_reaproveitado": "results_v3\\_great_modelo_c1_p2",
+ "max_tokens_classe1": 531,
+ "vram": {
+  "pico_alocada_mb": 379,
+  "pico_reservada_mb": 412
+ },
+ "amostragem": {
+  "blocos": 3,
+  "pedidas": 60,
+  "validas_total": 60,
+  "tempo_amostragem_s": 106.5
+ },
+ "diagnosticos": {
+  "classe": 1,
+  "n_amostras": 60,
+  "n_treino_classe": 21,
+  "copias_exatas": 0,
+  "celulas_alteradas_pos_proc": 75,
+  "linhas_alteradas_pos_proc": 42,
+  "score_momentos_pos_proc": 0.8285,
+  "dcr_mediana": 6.33624805399686,
+  "dcr_min": 3.658403888665719,
+  "frac_dcr_lt_1e6": 0.0,
+  "referencia_real_real_mediana": 6.022572613303272,
+  "momentos_d_media": 0.5674,
+  "momentos_d_logdp": 0.3556,
+  "score_momentos": 0.923,
+  "celulas_fora_faixa_treino": 74,
+  "linhas_com_fora_faixa_treino": 42,
+  "celulas_fora_faixa_classe": 132,
+  "linhas_com_fora_faixa_classe": 49,
+  "total_celulas": 6000,
+  "categoricas_nao_inteiras": 9
+ },
+ "colapso_categoricas": {
+  "n_categoricas": 89,
+  "constantes_amostra": 38,
+  "constantes_treino": 44,
+  "moda_frac_media_amostra": 0.902,
+  "moda_frac_media_treino": 0.881,
+  "valores_invalidos_binarias": 285
+ },
+ "criterios": {
+  "copias_zero": true,
+  "dcr_mediana_ge_3": true,
+  "score_momentos_le_1": true
+ },
+ "aprovado": true
+}
+    coluna  media_treino  media_amostra  dp_treino  dp_amostra  d_media  d_log_dp
+       AGE       -0.3342        -0.8262     1.0418      0.9502   0.4920    0.0921
+S_AD_KBRIG       -0.2311        -0.9035     1.0578      0.6053   0.6724    0.5582
+D_AD_KBRIG       -0.1403        -0.9467     1.1242      0.8147   0.8063    0.3219
+ S_AD_ORIT       -0.2495        -0.9402     0.7858      1.8854   0.6907    0.8752
+ D_AD_ORIT       -0.0075        -0.7367     0.9070      0.6345   0.7292    0.3572
+   K_BLOOD       -0.3195        -0.7520     1.0399      0.6217   0.4325    0.5144
+  Na_BLOOD       -0.5580        -0.5120     1.0545      0.8441   0.0460    0.2225
+ ALT_BLOOD        0.1958        -0.6442     1.5956      0.7100   0.8400    0.8097
+ AST_BLOOD        0.2366        -0.2803     1.3334      1.4496   0.5170    0.0836
+   L_BLOOD        0.3749         0.0672     1.3379      1.3987   0.3078    0.0445
+       ROE        0.6186        -0.0890     1.6747      1.6206   0.7076    0.0328

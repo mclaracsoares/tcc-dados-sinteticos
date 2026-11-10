@@ -1,0 +1,30 @@
+{"discriminator_steps": 5}
+Traceback (most recent call last):
+  File "C:\Users\clara\Downloads\tcc-dados-sinteticos-main\tcc-dados-sinteticos-main\v3\run_5025.py", line 298, in executar_unidade
+    Xs, ys = ger.gerar(gp, prev)
+             ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\clara\Downloads\tcc-dados-sinteticos-main\tcc-dados-sinteticos-main\v3\run_5025.py", line 145, in gerar
+    self.modelos[k] = self.ajustar(params)
+                      ~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\clara\Downloads\tcc-dados-sinteticos-main\tcc-dados-sinteticos-main\v3\run_5025.py", line 206, in ajustar
+    warnings.simplefilter("ignore"); s.fit(Xc)
+                                     ~~~~~^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\sdv\single_table\base.py", line 779, in fit
+    self.fit_processed_data(processed_data)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\sdv\single_table\base.py", line 748, in fit_processed_data
+    self._fit(processed_data)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\sdv\single_table\ctgan.py", line 308, in _fit
+    self._model.fit(processed_data, discrete_columns=discrete_columns)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\ctgan\synthesizers\base.py", line 52, in wrapper
+    return function(self, *args, **kwargs)
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\ctgan\synthesizers\ctgan.py", line 396, in fit
+    real = self._data_sampler.sample_data(
+        train_data, self._batch_size, col, opt
+    )
+  File "C:\Users\clara\venv_tcc_gpu\Lib\site-packages\ctgan\data_sampler.py", line 135, in sample_data
+    return data[idx]
+           ~~~~^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.35 MiB for an array with shape (500, 355) and data type float64

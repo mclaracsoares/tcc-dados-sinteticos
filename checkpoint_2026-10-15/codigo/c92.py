@@ -1,0 +1,10 @@
+# 9.2 Execução GAN: duas prevalências sintéticas (real ~2,5% e 50%), Cenários B e C
+t0 = time.time()
+res_gan_v2, res_gan_v3, diag_gan = rodar_gerativo("GAN")
+res_gan_v2.to_csv(RESULTS_DIR / "resultados_gan_jelud_tah_v2.csv", index=False)
+res_gan_v3.to_csv(RESULTS_DIR / "resultados_gan_jelud_tah_v3_balanceado.csv", index=False)
+diag_gan.to_csv(RESULTS_DIR / "diagnostico_gan_por_fold.csv", index=False)
+print(f"GAN concluído em {(time.time() - t0) / 60:.1f} min\n")
+print("GAN | prevalência real (~2,5%)"); print(res_gan_v2.to_string(index=False))
+print("\nGAN | 50% / 50%"); print(res_gan_v3.to_string(index=False))
+print("\nDiagnóstico por fold"); print(diag_gan.to_string(index=False))

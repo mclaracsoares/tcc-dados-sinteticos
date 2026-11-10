@@ -1,0 +1,10 @@
+# 8.2 Execução VAE: duas prevalências sintéticas (real ~2,5% e 50%), Cenários B e C
+t0 = time.time()
+res_vae_v2, res_vae_v3, diag_vae = rodar_gerativo("VAE")
+res_vae_v2.to_csv(RESULTS_DIR / "resultados_vae_jelud_tah_v2.csv", index=False)
+res_vae_v3.to_csv(RESULTS_DIR / "resultados_vae_jelud_tah_v3_balanceado.csv", index=False)
+diag_vae.to_csv(RESULTS_DIR / "diagnostico_vae_por_fold.csv", index=False)
+print(f"VAE concluído em {(time.time() - t0) / 60:.1f} min\n")
+print("VAE | prevalência real (~2,5%)"); print(res_vae_v2.to_string(index=False))
+print("\nVAE | 50% / 50%"); print(res_vae_v3.to_string(index=False))
+print("\nDiagnóstico por fold"); print(diag_vae.to_string(index=False))
